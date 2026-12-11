@@ -89,8 +89,8 @@ Flanders,metadata/fields,https://natuurdata.inbo.be/biocache-service/index/field
 Flanders,metadata/fields-unnest,https://natuurdata.inbo.be/biocache-service/occurrence/facets,TRUE
 Flanders,metadata/identifiers,https://api.gbif.org/v1/species/{id},TRUE
 Flanders,metadata/licences,https://natuurdata.inbo.be/image-service/ws/licence,TRUE
-Flanders,metadata/lists,https://natuurdata.inbo.be/species-list/ws/speciesList/,TRUE
-Flanders,metadata/lists-unnest,https://natuurdata.inbo.be/species-list/ws/speciesListItems/{list_id},TRUE
+Flanders,metadata/lists,https://natuurdata.inbo.be/lists/ws/speciesList/,TRUE
+Flanders,metadata/lists-unnest,https://natuurdata.inbo.be/lists/ws/speciesListItems/{list_id},TRUE
 Flanders,metadata/media,https://natuurdata.inbo.be/image-service/ws/image/{id},TRUE
 Flanders,metadata/profiles,https://natuurdata.inbo.be/data-quality-filter-service/api/v1/data-profiles,TRUE
 Flanders,metadata/profiles-unnest,https://natuurdata.inbo.be/data-quality-filter-service/api/v1/data-profiles/{profile},TRUE
