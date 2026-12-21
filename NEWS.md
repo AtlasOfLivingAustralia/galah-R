@@ -1,7 +1,8 @@
-# galah 2.4.1
+# galah 2.4-1
 
 ### Bug fixes
 * queries no longer fail when `between()` is called within `filter()`  (#318)
+* Update lists API for Flemish Living Atlas / VBP (#321)
 
 # galah 2.4.0
 
