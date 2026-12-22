@@ -34,23 +34,23 @@ galah_config(email = "your_email_here", verbose = FALSE)
 search_taxa("Petroica boodang") |> gt::gt()
 ```
 
-<!--html_preserve--><div id="cwbbxnzcgk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#cwbbxnzcgk table {
+<!--html_preserve--><div id="ductdnjffw" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ductdnjffw table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#cwbbxnzcgk thead, #cwbbxnzcgk tbody, #cwbbxnzcgk tfoot, #cwbbxnzcgk tr, #cwbbxnzcgk td, #cwbbxnzcgk th {
+#ductdnjffw thead, #ductdnjffw tbody, #ductdnjffw tfoot, #ductdnjffw tr, #ductdnjffw td, #ductdnjffw th {
   border-style: none;
 }
 
-#cwbbxnzcgk p {
+#ductdnjffw p {
   margin: 0;
   padding: 0;
 }
 
-#cwbbxnzcgk .gt_table {
+#ductdnjffw .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -76,12 +76,12 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-left-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_caption {
+#ductdnjffw .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#cwbbxnzcgk .gt_title {
+#ductdnjffw .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -93,7 +93,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-bottom-width: 0;
 }
 
-#cwbbxnzcgk .gt_subtitle {
+#ductdnjffw .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -105,7 +105,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-top-width: 0;
 }
 
-#cwbbxnzcgk .gt_heading {
+#ductdnjffw .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -117,13 +117,13 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_bottom_border {
+#ductdnjffw .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_col_headings {
+#ductdnjffw .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -138,7 +138,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_col_heading {
+#ductdnjffw .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -158,7 +158,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   overflow-x: hidden;
 }
 
-#cwbbxnzcgk .gt_column_spanner_outer {
+#ductdnjffw .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -170,15 +170,15 @@ search_taxa("Petroica boodang") |> gt::gt()
   padding-right: 4px;
 }
 
-#cwbbxnzcgk .gt_column_spanner_outer:first-child {
+#ductdnjffw .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#cwbbxnzcgk .gt_column_spanner_outer:last-child {
+#ductdnjffw .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#cwbbxnzcgk .gt_column_spanner {
+#ductdnjffw .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -190,11 +190,11 @@ search_taxa("Petroica boodang") |> gt::gt()
   width: 100%;
 }
 
-#cwbbxnzcgk .gt_spanner_row {
+#ductdnjffw .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#cwbbxnzcgk .gt_group_heading {
+#ductdnjffw .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -220,7 +220,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   text-align: left;
 }
 
-#cwbbxnzcgk .gt_empty_group_heading {
+#ductdnjffw .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -235,15 +235,15 @@ search_taxa("Petroica boodang") |> gt::gt()
   vertical-align: middle;
 }
 
-#cwbbxnzcgk .gt_from_md > :first-child {
+#ductdnjffw .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#cwbbxnzcgk .gt_from_md > :last-child {
+#ductdnjffw .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#cwbbxnzcgk .gt_row {
+#ductdnjffw .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -262,7 +262,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   overflow-x: hidden;
 }
 
-#cwbbxnzcgk .gt_stub {
+#ductdnjffw .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -275,7 +275,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   padding-right: 5px;
 }
 
-#cwbbxnzcgk .gt_stub_row_group {
+#ductdnjffw .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -289,15 +289,15 @@ search_taxa("Petroica boodang") |> gt::gt()
   vertical-align: top;
 }
 
-#cwbbxnzcgk .gt_row_group_first td {
+#ductdnjffw .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#cwbbxnzcgk .gt_row_group_first th {
+#ductdnjffw .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#cwbbxnzcgk .gt_summary_row {
+#ductdnjffw .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -307,16 +307,16 @@ search_taxa("Petroica boodang") |> gt::gt()
   padding-right: 5px;
 }
 
-#cwbbxnzcgk .gt_first_summary_row {
+#ductdnjffw .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_first_summary_row.thick {
+#ductdnjffw .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#cwbbxnzcgk .gt_last_summary_row {
+#ductdnjffw .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -326,7 +326,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_grand_summary_row {
+#ductdnjffw .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -336,7 +336,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   padding-right: 5px;
 }
 
-#cwbbxnzcgk .gt_first_grand_summary_row {
+#ductdnjffw .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -346,7 +346,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-top-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_last_grand_summary_row_top {
+#ductdnjffw .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -356,11 +356,11 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_striped {
+#ductdnjffw .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#cwbbxnzcgk .gt_table_body {
+#ductdnjffw .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -369,7 +369,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_footnotes {
+#ductdnjffw .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -383,7 +383,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_footnote {
+#ductdnjffw .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -392,7 +392,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   padding-right: 5px;
 }
 
-#cwbbxnzcgk .gt_sourcenotes {
+#ductdnjffw .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -406,7 +406,7 @@ search_taxa("Petroica boodang") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#cwbbxnzcgk .gt_sourcenote {
+#ductdnjffw .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -414,72 +414,72 @@ search_taxa("Petroica boodang") |> gt::gt()
   padding-right: 5px;
 }
 
-#cwbbxnzcgk .gt_left {
+#ductdnjffw .gt_left {
   text-align: left;
 }
 
-#cwbbxnzcgk .gt_center {
+#ductdnjffw .gt_center {
   text-align: center;
 }
 
-#cwbbxnzcgk .gt_right {
+#ductdnjffw .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#cwbbxnzcgk .gt_font_normal {
+#ductdnjffw .gt_font_normal {
   font-weight: normal;
 }
 
-#cwbbxnzcgk .gt_font_bold {
+#ductdnjffw .gt_font_bold {
   font-weight: bold;
 }
 
-#cwbbxnzcgk .gt_font_italic {
+#ductdnjffw .gt_font_italic {
   font-style: italic;
 }
 
-#cwbbxnzcgk .gt_super {
+#ductdnjffw .gt_super {
   font-size: 65%;
 }
 
-#cwbbxnzcgk .gt_footnote_marks {
+#ductdnjffw .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#cwbbxnzcgk .gt_asterisk {
+#ductdnjffw .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#cwbbxnzcgk .gt_indent_1 {
+#ductdnjffw .gt_indent_1 {
   text-indent: 5px;
 }
 
-#cwbbxnzcgk .gt_indent_2 {
+#ductdnjffw .gt_indent_2 {
   text-indent: 10px;
 }
 
-#cwbbxnzcgk .gt_indent_3 {
+#ductdnjffw .gt_indent_3 {
   text-indent: 15px;
 }
 
-#cwbbxnzcgk .gt_indent_4 {
+#ductdnjffw .gt_indent_4 {
   text-indent: 20px;
 }
 
-#cwbbxnzcgk .gt_indent_5 {
+#ductdnjffw .gt_indent_5 {
   text-indent: 25px;
 }
 
-#cwbbxnzcgk .katex-display {
+#ductdnjffw .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#cwbbxnzcgk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ductdnjffw div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -531,23 +531,23 @@ search_taxa("Petroica boodang") |> gt::gt()
 search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
 ```
 
-<!--html_preserve--><div id="sjpacfrnba" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#sjpacfrnba table {
+<!--html_preserve--><div id="majgkxlqpd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#majgkxlqpd table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#sjpacfrnba thead, #sjpacfrnba tbody, #sjpacfrnba tfoot, #sjpacfrnba tr, #sjpacfrnba td, #sjpacfrnba th {
+#majgkxlqpd thead, #majgkxlqpd tbody, #majgkxlqpd tfoot, #majgkxlqpd tr, #majgkxlqpd td, #majgkxlqpd th {
   border-style: none;
 }
 
-#sjpacfrnba p {
+#majgkxlqpd p {
   margin: 0;
   padding: 0;
 }
 
-#sjpacfrnba .gt_table {
+#majgkxlqpd .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -573,12 +573,12 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-left-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_caption {
+#majgkxlqpd .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#sjpacfrnba .gt_title {
+#majgkxlqpd .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -590,7 +590,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-bottom-width: 0;
 }
 
-#sjpacfrnba .gt_subtitle {
+#majgkxlqpd .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -602,7 +602,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-top-width: 0;
 }
 
-#sjpacfrnba .gt_heading {
+#majgkxlqpd .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -614,13 +614,13 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_bottom_border {
+#majgkxlqpd .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_col_headings {
+#majgkxlqpd .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -635,7 +635,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_col_heading {
+#majgkxlqpd .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -655,7 +655,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   overflow-x: hidden;
 }
 
-#sjpacfrnba .gt_column_spanner_outer {
+#majgkxlqpd .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -667,15 +667,15 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   padding-right: 4px;
 }
 
-#sjpacfrnba .gt_column_spanner_outer:first-child {
+#majgkxlqpd .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#sjpacfrnba .gt_column_spanner_outer:last-child {
+#majgkxlqpd .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#sjpacfrnba .gt_column_spanner {
+#majgkxlqpd .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -687,11 +687,11 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   width: 100%;
 }
 
-#sjpacfrnba .gt_spanner_row {
+#majgkxlqpd .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#sjpacfrnba .gt_group_heading {
+#majgkxlqpd .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -717,7 +717,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   text-align: left;
 }
 
-#sjpacfrnba .gt_empty_group_heading {
+#majgkxlqpd .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -732,15 +732,15 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   vertical-align: middle;
 }
 
-#sjpacfrnba .gt_from_md > :first-child {
+#majgkxlqpd .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#sjpacfrnba .gt_from_md > :last-child {
+#majgkxlqpd .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#sjpacfrnba .gt_row {
+#majgkxlqpd .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -759,7 +759,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   overflow-x: hidden;
 }
 
-#sjpacfrnba .gt_stub {
+#majgkxlqpd .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -772,7 +772,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   padding-right: 5px;
 }
 
-#sjpacfrnba .gt_stub_row_group {
+#majgkxlqpd .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -786,15 +786,15 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   vertical-align: top;
 }
 
-#sjpacfrnba .gt_row_group_first td {
+#majgkxlqpd .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#sjpacfrnba .gt_row_group_first th {
+#majgkxlqpd .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#sjpacfrnba .gt_summary_row {
+#majgkxlqpd .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -804,16 +804,16 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   padding-right: 5px;
 }
 
-#sjpacfrnba .gt_first_summary_row {
+#majgkxlqpd .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_first_summary_row.thick {
+#majgkxlqpd .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#sjpacfrnba .gt_last_summary_row {
+#majgkxlqpd .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -823,7 +823,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_grand_summary_row {
+#majgkxlqpd .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -833,7 +833,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   padding-right: 5px;
 }
 
-#sjpacfrnba .gt_first_grand_summary_row {
+#majgkxlqpd .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -843,7 +843,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-top-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_last_grand_summary_row_top {
+#majgkxlqpd .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -853,11 +853,11 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_striped {
+#majgkxlqpd .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#sjpacfrnba .gt_table_body {
+#majgkxlqpd .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -866,7 +866,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_footnotes {
+#majgkxlqpd .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -880,7 +880,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_footnote {
+#majgkxlqpd .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -889,7 +889,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   padding-right: 5px;
 }
 
-#sjpacfrnba .gt_sourcenotes {
+#majgkxlqpd .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -903,7 +903,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#sjpacfrnba .gt_sourcenote {
+#majgkxlqpd .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -911,72 +911,72 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
   padding-right: 5px;
 }
 
-#sjpacfrnba .gt_left {
+#majgkxlqpd .gt_left {
   text-align: left;
 }
 
-#sjpacfrnba .gt_center {
+#majgkxlqpd .gt_center {
   text-align: center;
 }
 
-#sjpacfrnba .gt_right {
+#majgkxlqpd .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#sjpacfrnba .gt_font_normal {
+#majgkxlqpd .gt_font_normal {
   font-weight: normal;
 }
 
-#sjpacfrnba .gt_font_bold {
+#majgkxlqpd .gt_font_bold {
   font-weight: bold;
 }
 
-#sjpacfrnba .gt_font_italic {
+#majgkxlqpd .gt_font_italic {
   font-style: italic;
 }
 
-#sjpacfrnba .gt_super {
+#majgkxlqpd .gt_super {
   font-size: 65%;
 }
 
-#sjpacfrnba .gt_footnote_marks {
+#majgkxlqpd .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#sjpacfrnba .gt_asterisk {
+#majgkxlqpd .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#sjpacfrnba .gt_indent_1 {
+#majgkxlqpd .gt_indent_1 {
   text-indent: 5px;
 }
 
-#sjpacfrnba .gt_indent_2 {
+#majgkxlqpd .gt_indent_2 {
   text-indent: 10px;
 }
 
-#sjpacfrnba .gt_indent_3 {
+#majgkxlqpd .gt_indent_3 {
   text-indent: 15px;
 }
 
-#sjpacfrnba .gt_indent_4 {
+#majgkxlqpd .gt_indent_4 {
   text-indent: 20px;
 }
 
-#sjpacfrnba .gt_indent_5 {
+#majgkxlqpd .gt_indent_5 {
   text-indent: 25px;
 }
 
-#sjpacfrnba .katex-display {
+#majgkxlqpd .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#sjpacfrnba div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#majgkxlqpd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1036,7 +1036,7 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
 </table>
 </div><!--/html_preserve-->
 <br>
-Where homonyms exist, `search_taxa()` will prompt users to clarify the search term by providing one or more taxonomic ranks in a `tibble`. This example differentiates among the genus Morganella in three kingdoms:
+Where homonyms exist, `search_taxa()` will prompt users to clarify the search term by providing one or more taxonomic ranks, either by using named ranks in your query (below), or by supplying a `tibble`. This example differentiates among the genus Morganella in three kingdoms:
 
 
 ``` r
@@ -1050,23 +1050,23 @@ search_taxa("Morganella") |> gt::gt()
 ## ✖ Homonym issue with "Morganella".
 ```
 
-<!--html_preserve--><div id="zudkautlhh" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#zudkautlhh table {
+<!--html_preserve--><div id="ocislbwany" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ocislbwany table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#zudkautlhh thead, #zudkautlhh tbody, #zudkautlhh tfoot, #zudkautlhh tr, #zudkautlhh td, #zudkautlhh th {
+#ocislbwany thead, #ocislbwany tbody, #ocislbwany tfoot, #ocislbwany tr, #ocislbwany td, #ocislbwany th {
   border-style: none;
 }
 
-#zudkautlhh p {
+#ocislbwany p {
   margin: 0;
   padding: 0;
 }
 
-#zudkautlhh .gt_table {
+#ocislbwany .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1092,12 +1092,12 @@ search_taxa("Morganella") |> gt::gt()
   border-left-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_caption {
+#ocislbwany .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#zudkautlhh .gt_title {
+#ocislbwany .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1109,7 +1109,7 @@ search_taxa("Morganella") |> gt::gt()
   border-bottom-width: 0;
 }
 
-#zudkautlhh .gt_subtitle {
+#ocislbwany .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1121,7 +1121,7 @@ search_taxa("Morganella") |> gt::gt()
   border-top-width: 0;
 }
 
-#zudkautlhh .gt_heading {
+#ocislbwany .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1133,13 +1133,13 @@ search_taxa("Morganella") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_bottom_border {
+#ocislbwany .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_col_headings {
+#ocislbwany .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1154,7 +1154,7 @@ search_taxa("Morganella") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_col_heading {
+#ocislbwany .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1174,7 +1174,7 @@ search_taxa("Morganella") |> gt::gt()
   overflow-x: hidden;
 }
 
-#zudkautlhh .gt_column_spanner_outer {
+#ocislbwany .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1186,15 +1186,15 @@ search_taxa("Morganella") |> gt::gt()
   padding-right: 4px;
 }
 
-#zudkautlhh .gt_column_spanner_outer:first-child {
+#ocislbwany .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#zudkautlhh .gt_column_spanner_outer:last-child {
+#ocislbwany .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#zudkautlhh .gt_column_spanner {
+#ocislbwany .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1206,11 +1206,11 @@ search_taxa("Morganella") |> gt::gt()
   width: 100%;
 }
 
-#zudkautlhh .gt_spanner_row {
+#ocislbwany .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#zudkautlhh .gt_group_heading {
+#ocislbwany .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1236,7 +1236,7 @@ search_taxa("Morganella") |> gt::gt()
   text-align: left;
 }
 
-#zudkautlhh .gt_empty_group_heading {
+#ocislbwany .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1251,15 +1251,15 @@ search_taxa("Morganella") |> gt::gt()
   vertical-align: middle;
 }
 
-#zudkautlhh .gt_from_md > :first-child {
+#ocislbwany .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#zudkautlhh .gt_from_md > :last-child {
+#ocislbwany .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#zudkautlhh .gt_row {
+#ocislbwany .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1278,7 +1278,7 @@ search_taxa("Morganella") |> gt::gt()
   overflow-x: hidden;
 }
 
-#zudkautlhh .gt_stub {
+#ocislbwany .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1291,7 +1291,7 @@ search_taxa("Morganella") |> gt::gt()
   padding-right: 5px;
 }
 
-#zudkautlhh .gt_stub_row_group {
+#ocislbwany .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1305,15 +1305,15 @@ search_taxa("Morganella") |> gt::gt()
   vertical-align: top;
 }
 
-#zudkautlhh .gt_row_group_first td {
+#ocislbwany .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#zudkautlhh .gt_row_group_first th {
+#ocislbwany .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#zudkautlhh .gt_summary_row {
+#ocislbwany .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1323,16 +1323,16 @@ search_taxa("Morganella") |> gt::gt()
   padding-right: 5px;
 }
 
-#zudkautlhh .gt_first_summary_row {
+#ocislbwany .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_first_summary_row.thick {
+#ocislbwany .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#zudkautlhh .gt_last_summary_row {
+#ocislbwany .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1342,7 +1342,7 @@ search_taxa("Morganella") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_grand_summary_row {
+#ocislbwany .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1352,7 +1352,7 @@ search_taxa("Morganella") |> gt::gt()
   padding-right: 5px;
 }
 
-#zudkautlhh .gt_first_grand_summary_row {
+#ocislbwany .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1362,7 +1362,7 @@ search_taxa("Morganella") |> gt::gt()
   border-top-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_last_grand_summary_row_top {
+#ocislbwany .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1372,11 +1372,11 @@ search_taxa("Morganella") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_striped {
+#ocislbwany .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#zudkautlhh .gt_table_body {
+#ocislbwany .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1385,7 +1385,7 @@ search_taxa("Morganella") |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_footnotes {
+#ocislbwany .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1399,7 +1399,7 @@ search_taxa("Morganella") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_footnote {
+#ocislbwany .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1408,7 +1408,7 @@ search_taxa("Morganella") |> gt::gt()
   padding-right: 5px;
 }
 
-#zudkautlhh .gt_sourcenotes {
+#ocislbwany .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1422,7 +1422,7 @@ search_taxa("Morganella") |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#zudkautlhh .gt_sourcenote {
+#ocislbwany .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1430,72 +1430,72 @@ search_taxa("Morganella") |> gt::gt()
   padding-right: 5px;
 }
 
-#zudkautlhh .gt_left {
+#ocislbwany .gt_left {
   text-align: left;
 }
 
-#zudkautlhh .gt_center {
+#ocislbwany .gt_center {
   text-align: center;
 }
 
-#zudkautlhh .gt_right {
+#ocislbwany .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#zudkautlhh .gt_font_normal {
+#ocislbwany .gt_font_normal {
   font-weight: normal;
 }
 
-#zudkautlhh .gt_font_bold {
+#ocislbwany .gt_font_bold {
   font-weight: bold;
 }
 
-#zudkautlhh .gt_font_italic {
+#ocislbwany .gt_font_italic {
   font-style: italic;
 }
 
-#zudkautlhh .gt_super {
+#ocislbwany .gt_super {
   font-size: 65%;
 }
 
-#zudkautlhh .gt_footnote_marks {
+#ocislbwany .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#zudkautlhh .gt_asterisk {
+#ocislbwany .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#zudkautlhh .gt_indent_1 {
+#ocislbwany .gt_indent_1 {
   text-indent: 5px;
 }
 
-#zudkautlhh .gt_indent_2 {
+#ocislbwany .gt_indent_2 {
   text-indent: 10px;
 }
 
-#zudkautlhh .gt_indent_3 {
+#ocislbwany .gt_indent_3 {
   text-indent: 15px;
 }
 
-#zudkautlhh .gt_indent_4 {
+#ocislbwany .gt_indent_4 {
   text-indent: 20px;
 }
 
-#zudkautlhh .gt_indent_5 {
+#ocislbwany .gt_indent_5 {
   text-indent: 25px;
 }
 
-#zudkautlhh .katex-display {
+#ocislbwany .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#zudkautlhh div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ocislbwany div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1516,26 +1516,26 @@ search_taxa("Morganella") |> gt::gt()
 
 
 ``` r
-search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
+search_taxa(kingdom = "Fungi", genus = "Morganella") |> gt::gt()
 ```
 
-<!--html_preserve--><div id="xurlldjyzc" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#xurlldjyzc table {
+<!--html_preserve--><div id="ggfbpmabzd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ggfbpmabzd table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#xurlldjyzc thead, #xurlldjyzc tbody, #xurlldjyzc tfoot, #xurlldjyzc tr, #xurlldjyzc td, #xurlldjyzc th {
+#ggfbpmabzd thead, #ggfbpmabzd tbody, #ggfbpmabzd tfoot, #ggfbpmabzd tr, #ggfbpmabzd td, #ggfbpmabzd th {
   border-style: none;
 }
 
-#xurlldjyzc p {
+#ggfbpmabzd p {
   margin: 0;
   padding: 0;
 }
 
-#xurlldjyzc .gt_table {
+#ggfbpmabzd .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1561,12 +1561,12 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-left-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_caption {
+#ggfbpmabzd .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#xurlldjyzc .gt_title {
+#ggfbpmabzd .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1578,7 +1578,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-bottom-width: 0;
 }
 
-#xurlldjyzc .gt_subtitle {
+#ggfbpmabzd .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1590,7 +1590,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-top-width: 0;
 }
 
-#xurlldjyzc .gt_heading {
+#ggfbpmabzd .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1602,13 +1602,13 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_bottom_border {
+#ggfbpmabzd .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_col_headings {
+#ggfbpmabzd .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1623,7 +1623,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_col_heading {
+#ggfbpmabzd .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1643,7 +1643,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   overflow-x: hidden;
 }
 
-#xurlldjyzc .gt_column_spanner_outer {
+#ggfbpmabzd .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1655,15 +1655,15 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   padding-right: 4px;
 }
 
-#xurlldjyzc .gt_column_spanner_outer:first-child {
+#ggfbpmabzd .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#xurlldjyzc .gt_column_spanner_outer:last-child {
+#ggfbpmabzd .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#xurlldjyzc .gt_column_spanner {
+#ggfbpmabzd .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1675,11 +1675,11 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   width: 100%;
 }
 
-#xurlldjyzc .gt_spanner_row {
+#ggfbpmabzd .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#xurlldjyzc .gt_group_heading {
+#ggfbpmabzd .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1705,7 +1705,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   text-align: left;
 }
 
-#xurlldjyzc .gt_empty_group_heading {
+#ggfbpmabzd .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1720,15 +1720,15 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   vertical-align: middle;
 }
 
-#xurlldjyzc .gt_from_md > :first-child {
+#ggfbpmabzd .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#xurlldjyzc .gt_from_md > :last-child {
+#ggfbpmabzd .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#xurlldjyzc .gt_row {
+#ggfbpmabzd .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1747,7 +1747,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   overflow-x: hidden;
 }
 
-#xurlldjyzc .gt_stub {
+#ggfbpmabzd .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1760,7 +1760,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   padding-right: 5px;
 }
 
-#xurlldjyzc .gt_stub_row_group {
+#ggfbpmabzd .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1774,15 +1774,15 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   vertical-align: top;
 }
 
-#xurlldjyzc .gt_row_group_first td {
+#ggfbpmabzd .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#xurlldjyzc .gt_row_group_first th {
+#ggfbpmabzd .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#xurlldjyzc .gt_summary_row {
+#ggfbpmabzd .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1792,16 +1792,16 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   padding-right: 5px;
 }
 
-#xurlldjyzc .gt_first_summary_row {
+#ggfbpmabzd .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_first_summary_row.thick {
+#ggfbpmabzd .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#xurlldjyzc .gt_last_summary_row {
+#ggfbpmabzd .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1811,7 +1811,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_grand_summary_row {
+#ggfbpmabzd .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1821,7 +1821,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   padding-right: 5px;
 }
 
-#xurlldjyzc .gt_first_grand_summary_row {
+#ggfbpmabzd .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1831,7 +1831,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-top-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_last_grand_summary_row_top {
+#ggfbpmabzd .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1841,11 +1841,11 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_striped {
+#ggfbpmabzd .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#xurlldjyzc .gt_table_body {
+#ggfbpmabzd .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1854,7 +1854,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_footnotes {
+#ggfbpmabzd .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1868,7 +1868,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_footnote {
+#ggfbpmabzd .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1877,7 +1877,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   padding-right: 5px;
 }
 
-#xurlldjyzc .gt_sourcenotes {
+#ggfbpmabzd .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1891,7 +1891,7 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#xurlldjyzc .gt_sourcenote {
+#ggfbpmabzd .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1899,72 +1899,72 @@ search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
   padding-right: 5px;
 }
 
-#xurlldjyzc .gt_left {
+#ggfbpmabzd .gt_left {
   text-align: left;
 }
 
-#xurlldjyzc .gt_center {
+#ggfbpmabzd .gt_center {
   text-align: center;
 }
 
-#xurlldjyzc .gt_right {
+#ggfbpmabzd .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#xurlldjyzc .gt_font_normal {
+#ggfbpmabzd .gt_font_normal {
   font-weight: normal;
 }
 
-#xurlldjyzc .gt_font_bold {
+#ggfbpmabzd .gt_font_bold {
   font-weight: bold;
 }
 
-#xurlldjyzc .gt_font_italic {
+#ggfbpmabzd .gt_font_italic {
   font-style: italic;
 }
 
-#xurlldjyzc .gt_super {
+#ggfbpmabzd .gt_super {
   font-size: 65%;
 }
 
-#xurlldjyzc .gt_footnote_marks {
+#ggfbpmabzd .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#xurlldjyzc .gt_asterisk {
+#ggfbpmabzd .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#xurlldjyzc .gt_indent_1 {
+#ggfbpmabzd .gt_indent_1 {
   text-indent: 5px;
 }
 
-#xurlldjyzc .gt_indent_2 {
+#ggfbpmabzd .gt_indent_2 {
   text-indent: 10px;
 }
 
-#xurlldjyzc .gt_indent_3 {
+#ggfbpmabzd .gt_indent_3 {
   text-indent: 15px;
 }
 
-#xurlldjyzc .gt_indent_4 {
+#ggfbpmabzd .gt_indent_4 {
   text-indent: 20px;
 }
 
-#xurlldjyzc .gt_indent_5 {
+#ggfbpmabzd .gt_indent_5 {
   text-indent: 25px;
 }
 
-#xurlldjyzc .katex-display {
+#ggfbpmabzd .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#xurlldjyzc div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ggfbpmabzd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2022,7 +2022,7 @@ galah_call() |>
 ## # A tibble: 1 × 1
 ##    count
 ##    <int>
-## 1 189490
+## 1 189819
 ```
 
 
@@ -2033,23 +2033,23 @@ galah_call(type = "species") |>
   gt::gt()
 ```
 
-<!--html_preserve--><div id="uwhugdhejk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#uwhugdhejk table {
+<!--html_preserve--><div id="qyxormadpr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#qyxormadpr table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#uwhugdhejk thead, #uwhugdhejk tbody, #uwhugdhejk tfoot, #uwhugdhejk tr, #uwhugdhejk td, #uwhugdhejk th {
+#qyxormadpr thead, #qyxormadpr tbody, #qyxormadpr tfoot, #qyxormadpr tr, #qyxormadpr td, #qyxormadpr th {
   border-style: none;
 }
 
-#uwhugdhejk p {
+#qyxormadpr p {
   margin: 0;
   padding: 0;
 }
 
-#uwhugdhejk .gt_table {
+#qyxormadpr .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2075,12 +2075,12 @@ galah_call(type = "species") |>
   border-left-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_caption {
+#qyxormadpr .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#uwhugdhejk .gt_title {
+#qyxormadpr .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2092,7 +2092,7 @@ galah_call(type = "species") |>
   border-bottom-width: 0;
 }
 
-#uwhugdhejk .gt_subtitle {
+#qyxormadpr .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2104,7 +2104,7 @@ galah_call(type = "species") |>
   border-top-width: 0;
 }
 
-#uwhugdhejk .gt_heading {
+#qyxormadpr .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2116,13 +2116,13 @@ galah_call(type = "species") |>
   border-right-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_bottom_border {
+#qyxormadpr .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_col_headings {
+#qyxormadpr .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2137,7 +2137,7 @@ galah_call(type = "species") |>
   border-right-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_col_heading {
+#qyxormadpr .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2157,7 +2157,7 @@ galah_call(type = "species") |>
   overflow-x: hidden;
 }
 
-#uwhugdhejk .gt_column_spanner_outer {
+#qyxormadpr .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2169,15 +2169,15 @@ galah_call(type = "species") |>
   padding-right: 4px;
 }
 
-#uwhugdhejk .gt_column_spanner_outer:first-child {
+#qyxormadpr .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#uwhugdhejk .gt_column_spanner_outer:last-child {
+#qyxormadpr .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#uwhugdhejk .gt_column_spanner {
+#qyxormadpr .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2189,11 +2189,11 @@ galah_call(type = "species") |>
   width: 100%;
 }
 
-#uwhugdhejk .gt_spanner_row {
+#qyxormadpr .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#uwhugdhejk .gt_group_heading {
+#qyxormadpr .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2219,7 +2219,7 @@ galah_call(type = "species") |>
   text-align: left;
 }
 
-#uwhugdhejk .gt_empty_group_heading {
+#qyxormadpr .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2234,15 +2234,15 @@ galah_call(type = "species") |>
   vertical-align: middle;
 }
 
-#uwhugdhejk .gt_from_md > :first-child {
+#qyxormadpr .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#uwhugdhejk .gt_from_md > :last-child {
+#qyxormadpr .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#uwhugdhejk .gt_row {
+#qyxormadpr .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2261,7 +2261,7 @@ galah_call(type = "species") |>
   overflow-x: hidden;
 }
 
-#uwhugdhejk .gt_stub {
+#qyxormadpr .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2274,7 +2274,7 @@ galah_call(type = "species") |>
   padding-right: 5px;
 }
 
-#uwhugdhejk .gt_stub_row_group {
+#qyxormadpr .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2288,15 +2288,15 @@ galah_call(type = "species") |>
   vertical-align: top;
 }
 
-#uwhugdhejk .gt_row_group_first td {
+#qyxormadpr .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#uwhugdhejk .gt_row_group_first th {
+#qyxormadpr .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#uwhugdhejk .gt_summary_row {
+#qyxormadpr .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2306,16 +2306,16 @@ galah_call(type = "species") |>
   padding-right: 5px;
 }
 
-#uwhugdhejk .gt_first_summary_row {
+#qyxormadpr .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_first_summary_row.thick {
+#qyxormadpr .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#uwhugdhejk .gt_last_summary_row {
+#qyxormadpr .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2325,7 +2325,7 @@ galah_call(type = "species") |>
   border-bottom-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_grand_summary_row {
+#qyxormadpr .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2335,7 +2335,7 @@ galah_call(type = "species") |>
   padding-right: 5px;
 }
 
-#uwhugdhejk .gt_first_grand_summary_row {
+#qyxormadpr .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2345,7 +2345,7 @@ galah_call(type = "species") |>
   border-top-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_last_grand_summary_row_top {
+#qyxormadpr .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2355,11 +2355,11 @@ galah_call(type = "species") |>
   border-bottom-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_striped {
+#qyxormadpr .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#uwhugdhejk .gt_table_body {
+#qyxormadpr .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2368,7 +2368,7 @@ galah_call(type = "species") |>
   border-bottom-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_footnotes {
+#qyxormadpr .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2382,7 +2382,7 @@ galah_call(type = "species") |>
   border-right-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_footnote {
+#qyxormadpr .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2391,7 +2391,7 @@ galah_call(type = "species") |>
   padding-right: 5px;
 }
 
-#uwhugdhejk .gt_sourcenotes {
+#qyxormadpr .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2405,7 +2405,7 @@ galah_call(type = "species") |>
   border-right-color: #D3D3D3;
 }
 
-#uwhugdhejk .gt_sourcenote {
+#qyxormadpr .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2413,72 +2413,72 @@ galah_call(type = "species") |>
   padding-right: 5px;
 }
 
-#uwhugdhejk .gt_left {
+#qyxormadpr .gt_left {
   text-align: left;
 }
 
-#uwhugdhejk .gt_center {
+#qyxormadpr .gt_center {
   text-align: center;
 }
 
-#uwhugdhejk .gt_right {
+#qyxormadpr .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#uwhugdhejk .gt_font_normal {
+#qyxormadpr .gt_font_normal {
   font-weight: normal;
 }
 
-#uwhugdhejk .gt_font_bold {
+#qyxormadpr .gt_font_bold {
   font-weight: bold;
 }
 
-#uwhugdhejk .gt_font_italic {
+#qyxormadpr .gt_font_italic {
   font-style: italic;
 }
 
-#uwhugdhejk .gt_super {
+#qyxormadpr .gt_super {
   font-size: 65%;
 }
 
-#uwhugdhejk .gt_footnote_marks {
+#qyxormadpr .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#uwhugdhejk .gt_asterisk {
+#qyxormadpr .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#uwhugdhejk .gt_indent_1 {
+#qyxormadpr .gt_indent_1 {
   text-indent: 5px;
 }
 
-#uwhugdhejk .gt_indent_2 {
+#qyxormadpr .gt_indent_2 {
   text-indent: 10px;
 }
 
-#uwhugdhejk .gt_indent_3 {
+#qyxormadpr .gt_indent_3 {
   text-indent: 15px;
 }
 
-#uwhugdhejk .gt_indent_4 {
+#qyxormadpr .gt_indent_4 {
   text-indent: 20px;
 }
 
-#uwhugdhejk .gt_indent_5 {
+#qyxormadpr .gt_indent_5 {
   text-indent: 25px;
 }
 
-#uwhugdhejk .katex-display {
+#qyxormadpr .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#uwhugdhejk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#qyxormadpr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2529,7 +2529,7 @@ galah_call(type = "species") |>
 
 ``` r
 galah_call() |>
-  identify(tibble(kingdom = "Fungi", genus = "Morganella")) |>
+  identify(kingdom = "Fungi", genus = "Morganella") |>
   collect() |>
   head() |> 
   gt::gt()
@@ -2537,28 +2537,25 @@ galah_call() |>
 
 ```
 ## Retrying in 1 seconds.
-## Retrying in 2 seconds.
-## Retrying in 4 seconds.
-## Retrying in 8 seconds.
 ```
 
-<!--html_preserve--><div id="fpmjxuizjo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#fpmjxuizjo table {
+<!--html_preserve--><div id="ftqpigjlst" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ftqpigjlst table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#fpmjxuizjo thead, #fpmjxuizjo tbody, #fpmjxuizjo tfoot, #fpmjxuizjo tr, #fpmjxuizjo td, #fpmjxuizjo th {
+#ftqpigjlst thead, #ftqpigjlst tbody, #ftqpigjlst tfoot, #ftqpigjlst tr, #ftqpigjlst td, #ftqpigjlst th {
   border-style: none;
 }
 
-#fpmjxuizjo p {
+#ftqpigjlst p {
   margin: 0;
   padding: 0;
 }
 
-#fpmjxuizjo .gt_table {
+#ftqpigjlst .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2584,12 +2581,12 @@ galah_call() |>
   border-left-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_caption {
+#ftqpigjlst .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#fpmjxuizjo .gt_title {
+#ftqpigjlst .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2601,7 +2598,7 @@ galah_call() |>
   border-bottom-width: 0;
 }
 
-#fpmjxuizjo .gt_subtitle {
+#ftqpigjlst .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2613,7 +2610,7 @@ galah_call() |>
   border-top-width: 0;
 }
 
-#fpmjxuizjo .gt_heading {
+#ftqpigjlst .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2625,13 +2622,13 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_bottom_border {
+#ftqpigjlst .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_col_headings {
+#ftqpigjlst .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2646,7 +2643,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_col_heading {
+#ftqpigjlst .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2666,7 +2663,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#fpmjxuizjo .gt_column_spanner_outer {
+#ftqpigjlst .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2678,15 +2675,15 @@ galah_call() |>
   padding-right: 4px;
 }
 
-#fpmjxuizjo .gt_column_spanner_outer:first-child {
+#ftqpigjlst .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#fpmjxuizjo .gt_column_spanner_outer:last-child {
+#ftqpigjlst .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#fpmjxuizjo .gt_column_spanner {
+#ftqpigjlst .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2698,11 +2695,11 @@ galah_call() |>
   width: 100%;
 }
 
-#fpmjxuizjo .gt_spanner_row {
+#ftqpigjlst .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#fpmjxuizjo .gt_group_heading {
+#ftqpigjlst .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2728,7 +2725,7 @@ galah_call() |>
   text-align: left;
 }
 
-#fpmjxuizjo .gt_empty_group_heading {
+#ftqpigjlst .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2743,15 +2740,15 @@ galah_call() |>
   vertical-align: middle;
 }
 
-#fpmjxuizjo .gt_from_md > :first-child {
+#ftqpigjlst .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#fpmjxuizjo .gt_from_md > :last-child {
+#ftqpigjlst .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#fpmjxuizjo .gt_row {
+#ftqpigjlst .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2770,7 +2767,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#fpmjxuizjo .gt_stub {
+#ftqpigjlst .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2783,7 +2780,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#fpmjxuizjo .gt_stub_row_group {
+#ftqpigjlst .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2797,15 +2794,15 @@ galah_call() |>
   vertical-align: top;
 }
 
-#fpmjxuizjo .gt_row_group_first td {
+#ftqpigjlst .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#fpmjxuizjo .gt_row_group_first th {
+#ftqpigjlst .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#fpmjxuizjo .gt_summary_row {
+#ftqpigjlst .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2815,16 +2812,16 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#fpmjxuizjo .gt_first_summary_row {
+#ftqpigjlst .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_first_summary_row.thick {
+#ftqpigjlst .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#fpmjxuizjo .gt_last_summary_row {
+#ftqpigjlst .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2834,7 +2831,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_grand_summary_row {
+#ftqpigjlst .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2844,7 +2841,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#fpmjxuizjo .gt_first_grand_summary_row {
+#ftqpigjlst .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2854,7 +2851,7 @@ galah_call() |>
   border-top-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_last_grand_summary_row_top {
+#ftqpigjlst .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2864,11 +2861,11 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_striped {
+#ftqpigjlst .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#fpmjxuizjo .gt_table_body {
+#ftqpigjlst .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2877,7 +2874,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_footnotes {
+#ftqpigjlst .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2891,7 +2888,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_footnote {
+#ftqpigjlst .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2900,7 +2897,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#fpmjxuizjo .gt_sourcenotes {
+#ftqpigjlst .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2914,7 +2911,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#fpmjxuizjo .gt_sourcenote {
+#ftqpigjlst .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2922,72 +2919,72 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#fpmjxuizjo .gt_left {
+#ftqpigjlst .gt_left {
   text-align: left;
 }
 
-#fpmjxuizjo .gt_center {
+#ftqpigjlst .gt_center {
   text-align: center;
 }
 
-#fpmjxuizjo .gt_right {
+#ftqpigjlst .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#fpmjxuizjo .gt_font_normal {
+#ftqpigjlst .gt_font_normal {
   font-weight: normal;
 }
 
-#fpmjxuizjo .gt_font_bold {
+#ftqpigjlst .gt_font_bold {
   font-weight: bold;
 }
 
-#fpmjxuizjo .gt_font_italic {
+#ftqpigjlst .gt_font_italic {
   font-style: italic;
 }
 
-#fpmjxuizjo .gt_super {
+#ftqpigjlst .gt_super {
   font-size: 65%;
 }
 
-#fpmjxuizjo .gt_footnote_marks {
+#ftqpigjlst .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#fpmjxuizjo .gt_asterisk {
+#ftqpigjlst .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#fpmjxuizjo .gt_indent_1 {
+#ftqpigjlst .gt_indent_1 {
   text-indent: 5px;
 }
 
-#fpmjxuizjo .gt_indent_2 {
+#ftqpigjlst .gt_indent_2 {
   text-indent: 10px;
 }
 
-#fpmjxuizjo .gt_indent_3 {
+#ftqpigjlst .gt_indent_3 {
   text-indent: 15px;
 }
 
-#fpmjxuizjo .gt_indent_4 {
+#ftqpigjlst .gt_indent_4 {
   text-indent: 20px;
 }
 
-#fpmjxuizjo .gt_indent_5 {
+#ftqpigjlst .gt_indent_5 {
   text-indent: 25px;
 }
 
-#fpmjxuizjo .katex-display {
+#ftqpigjlst .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#fpmjxuizjo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ftqpigjlst div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3083,7 +3080,7 @@ galah_call() |>
 ## # A tibble: 1 × 1
 ##    count
 ##    <int>
-## 1 189490
+## 1 189819
 ```
 
 Alternatively, we could use `filter()` after first checking taxonomy with 
@@ -3103,7 +3100,7 @@ galah_call() |>
 ## # A tibble: 1 × 1
 ##    count
 ##    <int>
-## 1 271723
+## 1 272138
 ```
 
 It is also possible to specify several species at once using `filter()`:
@@ -3122,23 +3119,23 @@ galah_call() |>
   gt::gt()
 ```
 
-<!--html_preserve--><div id="dmyxmfoiht" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#dmyxmfoiht table {
+<!--html_preserve--><div id="eyyefnlbtx" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#eyyefnlbtx table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#dmyxmfoiht thead, #dmyxmfoiht tbody, #dmyxmfoiht tfoot, #dmyxmfoiht tr, #dmyxmfoiht td, #dmyxmfoiht th {
+#eyyefnlbtx thead, #eyyefnlbtx tbody, #eyyefnlbtx tfoot, #eyyefnlbtx tr, #eyyefnlbtx td, #eyyefnlbtx th {
   border-style: none;
 }
 
-#dmyxmfoiht p {
+#eyyefnlbtx p {
   margin: 0;
   padding: 0;
 }
 
-#dmyxmfoiht .gt_table {
+#eyyefnlbtx .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3164,12 +3161,12 @@ galah_call() |>
   border-left-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_caption {
+#eyyefnlbtx .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#dmyxmfoiht .gt_title {
+#eyyefnlbtx .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3181,7 +3178,7 @@ galah_call() |>
   border-bottom-width: 0;
 }
 
-#dmyxmfoiht .gt_subtitle {
+#eyyefnlbtx .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3193,7 +3190,7 @@ galah_call() |>
   border-top-width: 0;
 }
 
-#dmyxmfoiht .gt_heading {
+#eyyefnlbtx .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3205,13 +3202,13 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_bottom_border {
+#eyyefnlbtx .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_col_headings {
+#eyyefnlbtx .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3226,7 +3223,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_col_heading {
+#eyyefnlbtx .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3246,7 +3243,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#dmyxmfoiht .gt_column_spanner_outer {
+#eyyefnlbtx .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3258,15 +3255,15 @@ galah_call() |>
   padding-right: 4px;
 }
 
-#dmyxmfoiht .gt_column_spanner_outer:first-child {
+#eyyefnlbtx .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#dmyxmfoiht .gt_column_spanner_outer:last-child {
+#eyyefnlbtx .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#dmyxmfoiht .gt_column_spanner {
+#eyyefnlbtx .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3278,11 +3275,11 @@ galah_call() |>
   width: 100%;
 }
 
-#dmyxmfoiht .gt_spanner_row {
+#eyyefnlbtx .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#dmyxmfoiht .gt_group_heading {
+#eyyefnlbtx .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3308,7 +3305,7 @@ galah_call() |>
   text-align: left;
 }
 
-#dmyxmfoiht .gt_empty_group_heading {
+#eyyefnlbtx .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3323,15 +3320,15 @@ galah_call() |>
   vertical-align: middle;
 }
 
-#dmyxmfoiht .gt_from_md > :first-child {
+#eyyefnlbtx .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#dmyxmfoiht .gt_from_md > :last-child {
+#eyyefnlbtx .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#dmyxmfoiht .gt_row {
+#eyyefnlbtx .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3350,7 +3347,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#dmyxmfoiht .gt_stub {
+#eyyefnlbtx .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3363,7 +3360,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#dmyxmfoiht .gt_stub_row_group {
+#eyyefnlbtx .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3377,15 +3374,15 @@ galah_call() |>
   vertical-align: top;
 }
 
-#dmyxmfoiht .gt_row_group_first td {
+#eyyefnlbtx .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#dmyxmfoiht .gt_row_group_first th {
+#eyyefnlbtx .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#dmyxmfoiht .gt_summary_row {
+#eyyefnlbtx .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3395,16 +3392,16 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#dmyxmfoiht .gt_first_summary_row {
+#eyyefnlbtx .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_first_summary_row.thick {
+#eyyefnlbtx .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#dmyxmfoiht .gt_last_summary_row {
+#eyyefnlbtx .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3414,7 +3411,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_grand_summary_row {
+#eyyefnlbtx .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3424,7 +3421,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#dmyxmfoiht .gt_first_grand_summary_row {
+#eyyefnlbtx .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3434,7 +3431,7 @@ galah_call() |>
   border-top-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_last_grand_summary_row_top {
+#eyyefnlbtx .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3444,11 +3441,11 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_striped {
+#eyyefnlbtx .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#dmyxmfoiht .gt_table_body {
+#eyyefnlbtx .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3457,7 +3454,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_footnotes {
+#eyyefnlbtx .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3471,7 +3468,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_footnote {
+#eyyefnlbtx .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3480,7 +3477,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#dmyxmfoiht .gt_sourcenotes {
+#eyyefnlbtx .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3494,7 +3491,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#dmyxmfoiht .gt_sourcenote {
+#eyyefnlbtx .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3502,72 +3499,72 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#dmyxmfoiht .gt_left {
+#eyyefnlbtx .gt_left {
   text-align: left;
 }
 
-#dmyxmfoiht .gt_center {
+#eyyefnlbtx .gt_center {
   text-align: center;
 }
 
-#dmyxmfoiht .gt_right {
+#eyyefnlbtx .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#dmyxmfoiht .gt_font_normal {
+#eyyefnlbtx .gt_font_normal {
   font-weight: normal;
 }
 
-#dmyxmfoiht .gt_font_bold {
+#eyyefnlbtx .gt_font_bold {
   font-weight: bold;
 }
 
-#dmyxmfoiht .gt_font_italic {
+#eyyefnlbtx .gt_font_italic {
   font-style: italic;
 }
 
-#dmyxmfoiht .gt_super {
+#eyyefnlbtx .gt_super {
   font-size: 65%;
 }
 
-#dmyxmfoiht .gt_footnote_marks {
+#eyyefnlbtx .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#dmyxmfoiht .gt_asterisk {
+#eyyefnlbtx .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#dmyxmfoiht .gt_indent_1 {
+#eyyefnlbtx .gt_indent_1 {
   text-indent: 5px;
 }
 
-#dmyxmfoiht .gt_indent_2 {
+#eyyefnlbtx .gt_indent_2 {
   text-indent: 10px;
 }
 
-#dmyxmfoiht .gt_indent_3 {
+#eyyefnlbtx .gt_indent_3 {
   text-indent: 15px;
 }
 
-#dmyxmfoiht .gt_indent_4 {
+#eyyefnlbtx .gt_indent_4 {
   text-indent: 20px;
 }
 
-#dmyxmfoiht .gt_indent_5 {
+#eyyefnlbtx .gt_indent_5 {
   text-indent: 25px;
 }
 
-#dmyxmfoiht .katex-display {
+#eyyefnlbtx .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#dmyxmfoiht div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#eyyefnlbtx div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3582,37 +3579,37 @@ galah_call() |>
   <tbody class="gt_table_body">
     <tr><td headers="species" class="gt_row gt_left">Petroica boodang</td>
 <td headers="vernacularName" class="gt_row gt_left">Scarlet Robin</td>
-<td headers="count" class="gt_row gt_right">122841</td></tr>
+<td headers="count" class="gt_row gt_right">123158</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica boodang</td>
 <td headers="vernacularName" class="gt_row gt_left">Eastern Scarlet Robin</td>
-<td headers="count" class="gt_row gt_right">28540</td></tr>
+<td headers="count" class="gt_row gt_right">28547</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica boodang</td>
 <td headers="vernacularName" class="gt_row gt_left">Tasmanian Scarlet Robin</td>
-<td headers="count" class="gt_row gt_right">22737</td></tr>
+<td headers="count" class="gt_row gt_right">22742</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica boodang</td>
 <td headers="vernacularName" class="gt_row gt_left">South-western Scarlet Robin</td>
 <td headers="count" class="gt_row gt_right">15372</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica goodenovii</td>
 <td headers="vernacularName" class="gt_row gt_left">Red-capped Robin</td>
-<td headers="count" class="gt_row gt_right">162435</td></tr>
+<td headers="count" class="gt_row gt_right">162602</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica phoenicea</td>
 <td headers="vernacularName" class="gt_row gt_left">Flame Robin</td>
-<td headers="count" class="gt_row gt_right">109288</td></tr>
+<td headers="count" class="gt_row gt_right">109536</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica rosea</td>
 <td headers="vernacularName" class="gt_row gt_left">Rose Robin</td>
-<td headers="count" class="gt_row gt_right">87620</td></tr>
+<td headers="count" class="gt_row gt_right">88041</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica rodinogaster</td>
 <td headers="vernacularName" class="gt_row gt_left">Pink Robin</td>
-<td headers="count" class="gt_row gt_right">19112</td></tr>
+<td headers="count" class="gt_row gt_right">19133</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica rodinogaster</td>
 <td headers="vernacularName" class="gt_row gt_left">Tasmanian Pink Robin</td>
-<td headers="count" class="gt_row gt_right">4227</td></tr>
+<td headers="count" class="gt_row gt_right">4229</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica rodinogaster</td>
 <td headers="vernacularName" class="gt_row gt_left">Mainland Pink Robin</td>
 <td headers="count" class="gt_row gt_right">1116</td></tr>
     <tr><td headers="species" class="gt_row gt_left">Petroica multicolor</td>
 <td headers="vernacularName" class="gt_row gt_left">Pacific Robin</td>
-<td headers="count" class="gt_row gt_right">6874</td></tr>
+<td headers="count" class="gt_row gt_right">6878</td></tr>
   </tbody>
   
 </table>
@@ -3632,23 +3629,23 @@ galah_call() |>
   gt::gt()
 ```
 
-<!--html_preserve--><div id="vijypjrriy" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#vijypjrriy table {
+<!--html_preserve--><div id="cfbkougkll" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#cfbkougkll table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#vijypjrriy thead, #vijypjrriy tbody, #vijypjrriy tfoot, #vijypjrriy tr, #vijypjrriy td, #vijypjrriy th {
+#cfbkougkll thead, #cfbkougkll tbody, #cfbkougkll tfoot, #cfbkougkll tr, #cfbkougkll td, #cfbkougkll th {
   border-style: none;
 }
 
-#vijypjrriy p {
+#cfbkougkll p {
   margin: 0;
   padding: 0;
 }
 
-#vijypjrriy .gt_table {
+#cfbkougkll .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3674,12 +3671,12 @@ galah_call() |>
   border-left-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_caption {
+#cfbkougkll .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#vijypjrriy .gt_title {
+#cfbkougkll .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3691,7 +3688,7 @@ galah_call() |>
   border-bottom-width: 0;
 }
 
-#vijypjrriy .gt_subtitle {
+#cfbkougkll .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3703,7 +3700,7 @@ galah_call() |>
   border-top-width: 0;
 }
 
-#vijypjrriy .gt_heading {
+#cfbkougkll .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3715,13 +3712,13 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_bottom_border {
+#cfbkougkll .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_col_headings {
+#cfbkougkll .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3736,7 +3733,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_col_heading {
+#cfbkougkll .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3756,7 +3753,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#vijypjrriy .gt_column_spanner_outer {
+#cfbkougkll .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3768,15 +3765,15 @@ galah_call() |>
   padding-right: 4px;
 }
 
-#vijypjrriy .gt_column_spanner_outer:first-child {
+#cfbkougkll .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#vijypjrriy .gt_column_spanner_outer:last-child {
+#cfbkougkll .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#vijypjrriy .gt_column_spanner {
+#cfbkougkll .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3788,11 +3785,11 @@ galah_call() |>
   width: 100%;
 }
 
-#vijypjrriy .gt_spanner_row {
+#cfbkougkll .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#vijypjrriy .gt_group_heading {
+#cfbkougkll .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3818,7 +3815,7 @@ galah_call() |>
   text-align: left;
 }
 
-#vijypjrriy .gt_empty_group_heading {
+#cfbkougkll .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3833,15 +3830,15 @@ galah_call() |>
   vertical-align: middle;
 }
 
-#vijypjrriy .gt_from_md > :first-child {
+#cfbkougkll .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#vijypjrriy .gt_from_md > :last-child {
+#cfbkougkll .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#vijypjrriy .gt_row {
+#cfbkougkll .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3860,7 +3857,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#vijypjrriy .gt_stub {
+#cfbkougkll .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3873,7 +3870,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#vijypjrriy .gt_stub_row_group {
+#cfbkougkll .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3887,15 +3884,15 @@ galah_call() |>
   vertical-align: top;
 }
 
-#vijypjrriy .gt_row_group_first td {
+#cfbkougkll .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#vijypjrriy .gt_row_group_first th {
+#cfbkougkll .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#vijypjrriy .gt_summary_row {
+#cfbkougkll .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3905,16 +3902,16 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#vijypjrriy .gt_first_summary_row {
+#cfbkougkll .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_first_summary_row.thick {
+#cfbkougkll .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#vijypjrriy .gt_last_summary_row {
+#cfbkougkll .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3924,7 +3921,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_grand_summary_row {
+#cfbkougkll .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3934,7 +3931,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#vijypjrriy .gt_first_grand_summary_row {
+#cfbkougkll .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3944,7 +3941,7 @@ galah_call() |>
   border-top-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_last_grand_summary_row_top {
+#cfbkougkll .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3954,11 +3951,11 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_striped {
+#cfbkougkll .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#vijypjrriy .gt_table_body {
+#cfbkougkll .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3967,7 +3964,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_footnotes {
+#cfbkougkll .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3981,7 +3978,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_footnote {
+#cfbkougkll .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3990,7 +3987,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#vijypjrriy .gt_sourcenotes {
+#cfbkougkll .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4004,7 +4001,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#vijypjrriy .gt_sourcenote {
+#cfbkougkll .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4012,72 +4009,72 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#vijypjrriy .gt_left {
+#cfbkougkll .gt_left {
   text-align: left;
 }
 
-#vijypjrriy .gt_center {
+#cfbkougkll .gt_center {
   text-align: center;
 }
 
-#vijypjrriy .gt_right {
+#cfbkougkll .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#vijypjrriy .gt_font_normal {
+#cfbkougkll .gt_font_normal {
   font-weight: normal;
 }
 
-#vijypjrriy .gt_font_bold {
+#cfbkougkll .gt_font_bold {
   font-weight: bold;
 }
 
-#vijypjrriy .gt_font_italic {
+#cfbkougkll .gt_font_italic {
   font-style: italic;
 }
 
-#vijypjrriy .gt_super {
+#cfbkougkll .gt_super {
   font-size: 65%;
 }
 
-#vijypjrriy .gt_footnote_marks {
+#cfbkougkll .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#vijypjrriy .gt_asterisk {
+#cfbkougkll .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#vijypjrriy .gt_indent_1 {
+#cfbkougkll .gt_indent_1 {
   text-indent: 5px;
 }
 
-#vijypjrriy .gt_indent_2 {
+#cfbkougkll .gt_indent_2 {
   text-indent: 10px;
 }
 
-#vijypjrriy .gt_indent_3 {
+#cfbkougkll .gt_indent_3 {
   text-indent: 15px;
 }
 
-#vijypjrriy .gt_indent_4 {
+#cfbkougkll .gt_indent_4 {
   text-indent: 20px;
 }
 
-#vijypjrriy .gt_indent_5 {
+#cfbkougkll .gt_indent_5 {
   text-indent: 25px;
 }
 
-#vijypjrriy .katex-display {
+#cfbkougkll .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#vijypjrriy div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#cfbkougkll div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -4090,17 +4087,17 @@ galah_call() |>
   </thead>
   <tbody class="gt_table_body">
     <tr><td headers="phylum" class="gt_row gt_left">Arthropoda</td>
-<td headers="count" class="gt_row gt_right">12814440</td></tr>
+<td headers="count" class="gt_row gt_right">13068652</td></tr>
     <tr><td headers="phylum" class="gt_row gt_left">Mollusca</td>
-<td headers="count" class="gt_row gt_right">2248208</td></tr>
+<td headers="count" class="gt_row gt_right">2263422</td></tr>
     <tr><td headers="phylum" class="gt_row gt_left">Cnidaria</td>
-<td headers="count" class="gt_row gt_right">414522</td></tr>
+<td headers="count" class="gt_row gt_right">417693</td></tr>
     <tr><td headers="phylum" class="gt_row gt_left">Annelida</td>
-<td headers="count" class="gt_row gt_right">366344</td></tr>
+<td headers="count" class="gt_row gt_right">367173</td></tr>
     <tr><td headers="phylum" class="gt_row gt_left">Echinodermata</td>
-<td headers="count" class="gt_row gt_right">256984</td></tr>
+<td headers="count" class="gt_row gt_right">258767</td></tr>
     <tr><td headers="phylum" class="gt_row gt_left">Porifera</td>
-<td headers="count" class="gt_row gt_right">164241</td></tr>
+<td headers="count" class="gt_row gt_right">164918</td></tr>
   </tbody>
   
 </table>
@@ -4129,23 +4126,23 @@ galah_call() |>
   gt::gt()
 ```
 
-<!--html_preserve--><div id="qvjatodjkm" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#qvjatodjkm table {
+<!--html_preserve--><div id="gafkbjfmvi" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#gafkbjfmvi table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#qvjatodjkm thead, #qvjatodjkm tbody, #qvjatodjkm tfoot, #qvjatodjkm tr, #qvjatodjkm td, #qvjatodjkm th {
+#gafkbjfmvi thead, #gafkbjfmvi tbody, #gafkbjfmvi tfoot, #gafkbjfmvi tr, #gafkbjfmvi td, #gafkbjfmvi th {
   border-style: none;
 }
 
-#qvjatodjkm p {
+#gafkbjfmvi p {
   margin: 0;
   padding: 0;
 }
 
-#qvjatodjkm .gt_table {
+#gafkbjfmvi .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -4171,12 +4168,12 @@ galah_call() |>
   border-left-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_caption {
+#gafkbjfmvi .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#qvjatodjkm .gt_title {
+#gafkbjfmvi .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -4188,7 +4185,7 @@ galah_call() |>
   border-bottom-width: 0;
 }
 
-#qvjatodjkm .gt_subtitle {
+#gafkbjfmvi .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -4200,7 +4197,7 @@ galah_call() |>
   border-top-width: 0;
 }
 
-#qvjatodjkm .gt_heading {
+#gafkbjfmvi .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -4212,13 +4209,13 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_bottom_border {
+#gafkbjfmvi .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_col_headings {
+#gafkbjfmvi .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4233,7 +4230,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_col_heading {
+#gafkbjfmvi .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4253,7 +4250,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#qvjatodjkm .gt_column_spanner_outer {
+#gafkbjfmvi .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4265,15 +4262,15 @@ galah_call() |>
   padding-right: 4px;
 }
 
-#qvjatodjkm .gt_column_spanner_outer:first-child {
+#gafkbjfmvi .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#qvjatodjkm .gt_column_spanner_outer:last-child {
+#gafkbjfmvi .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#qvjatodjkm .gt_column_spanner {
+#gafkbjfmvi .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -4285,11 +4282,11 @@ galah_call() |>
   width: 100%;
 }
 
-#qvjatodjkm .gt_spanner_row {
+#gafkbjfmvi .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#qvjatodjkm .gt_group_heading {
+#gafkbjfmvi .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4315,7 +4312,7 @@ galah_call() |>
   text-align: left;
 }
 
-#qvjatodjkm .gt_empty_group_heading {
+#gafkbjfmvi .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -4330,15 +4327,15 @@ galah_call() |>
   vertical-align: middle;
 }
 
-#qvjatodjkm .gt_from_md > :first-child {
+#gafkbjfmvi .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#qvjatodjkm .gt_from_md > :last-child {
+#gafkbjfmvi .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#qvjatodjkm .gt_row {
+#gafkbjfmvi .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4357,7 +4354,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#qvjatodjkm .gt_stub {
+#gafkbjfmvi .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4370,7 +4367,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#qvjatodjkm .gt_stub_row_group {
+#gafkbjfmvi .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4384,15 +4381,15 @@ galah_call() |>
   vertical-align: top;
 }
 
-#qvjatodjkm .gt_row_group_first td {
+#gafkbjfmvi .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#qvjatodjkm .gt_row_group_first th {
+#gafkbjfmvi .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#qvjatodjkm .gt_summary_row {
+#gafkbjfmvi .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4402,16 +4399,16 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#qvjatodjkm .gt_first_summary_row {
+#gafkbjfmvi .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_first_summary_row.thick {
+#gafkbjfmvi .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#qvjatodjkm .gt_last_summary_row {
+#gafkbjfmvi .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4421,7 +4418,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_grand_summary_row {
+#gafkbjfmvi .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4431,7 +4428,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#qvjatodjkm .gt_first_grand_summary_row {
+#gafkbjfmvi .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4441,7 +4438,7 @@ galah_call() |>
   border-top-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_last_grand_summary_row_top {
+#gafkbjfmvi .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4451,11 +4448,11 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_striped {
+#gafkbjfmvi .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#qvjatodjkm .gt_table_body {
+#gafkbjfmvi .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4464,7 +4461,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_footnotes {
+#gafkbjfmvi .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4478,7 +4475,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_footnote {
+#gafkbjfmvi .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -4487,7 +4484,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#qvjatodjkm .gt_sourcenotes {
+#gafkbjfmvi .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4501,7 +4498,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#qvjatodjkm .gt_sourcenote {
+#gafkbjfmvi .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4509,72 +4506,72 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#qvjatodjkm .gt_left {
+#gafkbjfmvi .gt_left {
   text-align: left;
 }
 
-#qvjatodjkm .gt_center {
+#gafkbjfmvi .gt_center {
   text-align: center;
 }
 
-#qvjatodjkm .gt_right {
+#gafkbjfmvi .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#qvjatodjkm .gt_font_normal {
+#gafkbjfmvi .gt_font_normal {
   font-weight: normal;
 }
 
-#qvjatodjkm .gt_font_bold {
+#gafkbjfmvi .gt_font_bold {
   font-weight: bold;
 }
 
-#qvjatodjkm .gt_font_italic {
+#gafkbjfmvi .gt_font_italic {
   font-style: italic;
 }
 
-#qvjatodjkm .gt_super {
+#gafkbjfmvi .gt_super {
   font-size: 65%;
 }
 
-#qvjatodjkm .gt_footnote_marks {
+#gafkbjfmvi .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#qvjatodjkm .gt_asterisk {
+#gafkbjfmvi .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#qvjatodjkm .gt_indent_1 {
+#gafkbjfmvi .gt_indent_1 {
   text-indent: 5px;
 }
 
-#qvjatodjkm .gt_indent_2 {
+#gafkbjfmvi .gt_indent_2 {
   text-indent: 10px;
 }
 
-#qvjatodjkm .gt_indent_3 {
+#gafkbjfmvi .gt_indent_3 {
   text-indent: 15px;
 }
 
-#qvjatodjkm .gt_indent_4 {
+#gafkbjfmvi .gt_indent_4 {
   text-indent: 20px;
 }
 
-#qvjatodjkm .gt_indent_5 {
+#gafkbjfmvi .gt_indent_5 {
   text-indent: 25px;
 }
 
-#qvjatodjkm .katex-display {
+#gafkbjfmvi .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#qvjatodjkm div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#gafkbjfmvi div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -4591,11 +4588,11 @@ galah_call() |>
     <tr><td headers="scientificName" class="gt_row gt_left">Pitta (Pitta) versicolor</td>
 <td headers="taxonRank" class="gt_row gt_left">species</td>
 <td headers="taxonRank_label" class="gt_row gt_left">Species</td>
-<td headers="count" class="gt_row gt_right">38999</td></tr>
+<td headers="count" class="gt_row gt_right">39116</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Pitta (Pitta) iris</td>
 <td headers="taxonRank" class="gt_row gt_left">species</td>
 <td headers="taxonRank_label" class="gt_row gt_left">Species</td>
-<td headers="count" class="gt_row gt_right">8483</td></tr>
+<td headers="count" class="gt_row gt_right">8643</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Pitta (Pitta) versicolor versicolor</td>
 <td headers="taxonRank" class="gt_row gt_left">subspecies</td>
 <td headers="taxonRank_label" class="gt_row gt_left">Subspecies</td>
@@ -4662,23 +4659,23 @@ tas_endemic <- c("Sarcophilus", # Tasmanian Devil
 search_taxa(tas_endemic) |> gt::gt()
 ```
 
-<!--html_preserve--><div id="utyfqfaspd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#utyfqfaspd table {
+<!--html_preserve--><div id="tanisbeaxh" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#tanisbeaxh table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#utyfqfaspd thead, #utyfqfaspd tbody, #utyfqfaspd tfoot, #utyfqfaspd tr, #utyfqfaspd td, #utyfqfaspd th {
+#tanisbeaxh thead, #tanisbeaxh tbody, #tanisbeaxh tfoot, #tanisbeaxh tr, #tanisbeaxh td, #tanisbeaxh th {
   border-style: none;
 }
 
-#utyfqfaspd p {
+#tanisbeaxh p {
   margin: 0;
   padding: 0;
 }
 
-#utyfqfaspd .gt_table {
+#tanisbeaxh .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -4704,12 +4701,12 @@ search_taxa(tas_endemic) |> gt::gt()
   border-left-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_caption {
+#tanisbeaxh .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#utyfqfaspd .gt_title {
+#tanisbeaxh .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -4721,7 +4718,7 @@ search_taxa(tas_endemic) |> gt::gt()
   border-bottom-width: 0;
 }
 
-#utyfqfaspd .gt_subtitle {
+#tanisbeaxh .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -4733,7 +4730,7 @@ search_taxa(tas_endemic) |> gt::gt()
   border-top-width: 0;
 }
 
-#utyfqfaspd .gt_heading {
+#tanisbeaxh .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -4745,13 +4742,13 @@ search_taxa(tas_endemic) |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_bottom_border {
+#tanisbeaxh .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_col_headings {
+#tanisbeaxh .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4766,7 +4763,7 @@ search_taxa(tas_endemic) |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_col_heading {
+#tanisbeaxh .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4786,7 +4783,7 @@ search_taxa(tas_endemic) |> gt::gt()
   overflow-x: hidden;
 }
 
-#utyfqfaspd .gt_column_spanner_outer {
+#tanisbeaxh .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4798,15 +4795,15 @@ search_taxa(tas_endemic) |> gt::gt()
   padding-right: 4px;
 }
 
-#utyfqfaspd .gt_column_spanner_outer:first-child {
+#tanisbeaxh .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#utyfqfaspd .gt_column_spanner_outer:last-child {
+#tanisbeaxh .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#utyfqfaspd .gt_column_spanner {
+#tanisbeaxh .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -4818,11 +4815,11 @@ search_taxa(tas_endemic) |> gt::gt()
   width: 100%;
 }
 
-#utyfqfaspd .gt_spanner_row {
+#tanisbeaxh .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#utyfqfaspd .gt_group_heading {
+#tanisbeaxh .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4848,7 +4845,7 @@ search_taxa(tas_endemic) |> gt::gt()
   text-align: left;
 }
 
-#utyfqfaspd .gt_empty_group_heading {
+#tanisbeaxh .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -4863,15 +4860,15 @@ search_taxa(tas_endemic) |> gt::gt()
   vertical-align: middle;
 }
 
-#utyfqfaspd .gt_from_md > :first-child {
+#tanisbeaxh .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#utyfqfaspd .gt_from_md > :last-child {
+#tanisbeaxh .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#utyfqfaspd .gt_row {
+#tanisbeaxh .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4890,7 +4887,7 @@ search_taxa(tas_endemic) |> gt::gt()
   overflow-x: hidden;
 }
 
-#utyfqfaspd .gt_stub {
+#tanisbeaxh .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4903,7 +4900,7 @@ search_taxa(tas_endemic) |> gt::gt()
   padding-right: 5px;
 }
 
-#utyfqfaspd .gt_stub_row_group {
+#tanisbeaxh .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4917,15 +4914,15 @@ search_taxa(tas_endemic) |> gt::gt()
   vertical-align: top;
 }
 
-#utyfqfaspd .gt_row_group_first td {
+#tanisbeaxh .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#utyfqfaspd .gt_row_group_first th {
+#tanisbeaxh .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#utyfqfaspd .gt_summary_row {
+#tanisbeaxh .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4935,16 +4932,16 @@ search_taxa(tas_endemic) |> gt::gt()
   padding-right: 5px;
 }
 
-#utyfqfaspd .gt_first_summary_row {
+#tanisbeaxh .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_first_summary_row.thick {
+#tanisbeaxh .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#utyfqfaspd .gt_last_summary_row {
+#tanisbeaxh .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4954,7 +4951,7 @@ search_taxa(tas_endemic) |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_grand_summary_row {
+#tanisbeaxh .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4964,7 +4961,7 @@ search_taxa(tas_endemic) |> gt::gt()
   padding-right: 5px;
 }
 
-#utyfqfaspd .gt_first_grand_summary_row {
+#tanisbeaxh .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4974,7 +4971,7 @@ search_taxa(tas_endemic) |> gt::gt()
   border-top-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_last_grand_summary_row_top {
+#tanisbeaxh .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4984,11 +4981,11 @@ search_taxa(tas_endemic) |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_striped {
+#tanisbeaxh .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#utyfqfaspd .gt_table_body {
+#tanisbeaxh .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4997,7 +4994,7 @@ search_taxa(tas_endemic) |> gt::gt()
   border-bottom-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_footnotes {
+#tanisbeaxh .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5011,7 +5008,7 @@ search_taxa(tas_endemic) |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_footnote {
+#tanisbeaxh .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -5020,7 +5017,7 @@ search_taxa(tas_endemic) |> gt::gt()
   padding-right: 5px;
 }
 
-#utyfqfaspd .gt_sourcenotes {
+#tanisbeaxh .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5034,7 +5031,7 @@ search_taxa(tas_endemic) |> gt::gt()
   border-right-color: #D3D3D3;
 }
 
-#utyfqfaspd .gt_sourcenote {
+#tanisbeaxh .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -5042,72 +5039,72 @@ search_taxa(tas_endemic) |> gt::gt()
   padding-right: 5px;
 }
 
-#utyfqfaspd .gt_left {
+#tanisbeaxh .gt_left {
   text-align: left;
 }
 
-#utyfqfaspd .gt_center {
+#tanisbeaxh .gt_center {
   text-align: center;
 }
 
-#utyfqfaspd .gt_right {
+#tanisbeaxh .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#utyfqfaspd .gt_font_normal {
+#tanisbeaxh .gt_font_normal {
   font-weight: normal;
 }
 
-#utyfqfaspd .gt_font_bold {
+#tanisbeaxh .gt_font_bold {
   font-weight: bold;
 }
 
-#utyfqfaspd .gt_font_italic {
+#tanisbeaxh .gt_font_italic {
   font-style: italic;
 }
 
-#utyfqfaspd .gt_super {
+#tanisbeaxh .gt_super {
   font-size: 65%;
 }
 
-#utyfqfaspd .gt_footnote_marks {
+#tanisbeaxh .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#utyfqfaspd .gt_asterisk {
+#tanisbeaxh .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#utyfqfaspd .gt_indent_1 {
+#tanisbeaxh .gt_indent_1 {
   text-indent: 5px;
 }
 
-#utyfqfaspd .gt_indent_2 {
+#tanisbeaxh .gt_indent_2 {
   text-indent: 10px;
 }
 
-#utyfqfaspd .gt_indent_3 {
+#tanisbeaxh .gt_indent_3 {
   text-indent: 15px;
 }
 
-#utyfqfaspd .gt_indent_4 {
+#tanisbeaxh .gt_indent_4 {
   text-indent: 20px;
 }
 
-#utyfqfaspd .gt_indent_5 {
+#tanisbeaxh .gt_indent_5 {
   text-indent: 25px;
 }
 
-#utyfqfaspd .katex-display {
+#tanisbeaxh .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#utyfqfaspd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#tanisbeaxh div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -5237,23 +5234,23 @@ galah_call() |>
   gt::gt()
 ```
 
-<!--html_preserve--><div id="nmjqzeutic" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#nmjqzeutic table {
+<!--html_preserve--><div id="kljtctqjvi" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#kljtctqjvi table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#nmjqzeutic thead, #nmjqzeutic tbody, #nmjqzeutic tfoot, #nmjqzeutic tr, #nmjqzeutic td, #nmjqzeutic th {
+#kljtctqjvi thead, #kljtctqjvi tbody, #kljtctqjvi tfoot, #kljtctqjvi tr, #kljtctqjvi td, #kljtctqjvi th {
   border-style: none;
 }
 
-#nmjqzeutic p {
+#kljtctqjvi p {
   margin: 0;
   padding: 0;
 }
 
-#nmjqzeutic .gt_table {
+#kljtctqjvi .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -5279,12 +5276,12 @@ galah_call() |>
   border-left-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_caption {
+#kljtctqjvi .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#nmjqzeutic .gt_title {
+#kljtctqjvi .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -5296,7 +5293,7 @@ galah_call() |>
   border-bottom-width: 0;
 }
 
-#nmjqzeutic .gt_subtitle {
+#kljtctqjvi .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -5308,7 +5305,7 @@ galah_call() |>
   border-top-width: 0;
 }
 
-#nmjqzeutic .gt_heading {
+#kljtctqjvi .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -5320,13 +5317,13 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_bottom_border {
+#kljtctqjvi .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_col_headings {
+#kljtctqjvi .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5341,7 +5338,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_col_heading {
+#kljtctqjvi .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5361,7 +5358,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#nmjqzeutic .gt_column_spanner_outer {
+#kljtctqjvi .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5373,15 +5370,15 @@ galah_call() |>
   padding-right: 4px;
 }
 
-#nmjqzeutic .gt_column_spanner_outer:first-child {
+#kljtctqjvi .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#nmjqzeutic .gt_column_spanner_outer:last-child {
+#kljtctqjvi .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#nmjqzeutic .gt_column_spanner {
+#kljtctqjvi .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -5393,11 +5390,11 @@ galah_call() |>
   width: 100%;
 }
 
-#nmjqzeutic .gt_spanner_row {
+#kljtctqjvi .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#nmjqzeutic .gt_group_heading {
+#kljtctqjvi .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5423,7 +5420,7 @@ galah_call() |>
   text-align: left;
 }
 
-#nmjqzeutic .gt_empty_group_heading {
+#kljtctqjvi .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -5438,15 +5435,15 @@ galah_call() |>
   vertical-align: middle;
 }
 
-#nmjqzeutic .gt_from_md > :first-child {
+#kljtctqjvi .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#nmjqzeutic .gt_from_md > :last-child {
+#kljtctqjvi .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#nmjqzeutic .gt_row {
+#kljtctqjvi .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5465,7 +5462,7 @@ galah_call() |>
   overflow-x: hidden;
 }
 
-#nmjqzeutic .gt_stub {
+#kljtctqjvi .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5478,7 +5475,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#nmjqzeutic .gt_stub_row_group {
+#kljtctqjvi .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5492,15 +5489,15 @@ galah_call() |>
   vertical-align: top;
 }
 
-#nmjqzeutic .gt_row_group_first td {
+#kljtctqjvi .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#nmjqzeutic .gt_row_group_first th {
+#kljtctqjvi .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#nmjqzeutic .gt_summary_row {
+#kljtctqjvi .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5510,16 +5507,16 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#nmjqzeutic .gt_first_summary_row {
+#kljtctqjvi .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_first_summary_row.thick {
+#kljtctqjvi .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#nmjqzeutic .gt_last_summary_row {
+#kljtctqjvi .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5529,7 +5526,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_grand_summary_row {
+#kljtctqjvi .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5539,7 +5536,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#nmjqzeutic .gt_first_grand_summary_row {
+#kljtctqjvi .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5549,7 +5546,7 @@ galah_call() |>
   border-top-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_last_grand_summary_row_top {
+#kljtctqjvi .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5559,11 +5556,11 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_striped {
+#kljtctqjvi .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#nmjqzeutic .gt_table_body {
+#kljtctqjvi .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5572,7 +5569,7 @@ galah_call() |>
   border-bottom-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_footnotes {
+#kljtctqjvi .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5586,7 +5583,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_footnote {
+#kljtctqjvi .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -5595,7 +5592,7 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#nmjqzeutic .gt_sourcenotes {
+#kljtctqjvi .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5609,7 +5606,7 @@ galah_call() |>
   border-right-color: #D3D3D3;
 }
 
-#nmjqzeutic .gt_sourcenote {
+#kljtctqjvi .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -5617,72 +5614,72 @@ galah_call() |>
   padding-right: 5px;
 }
 
-#nmjqzeutic .gt_left {
+#kljtctqjvi .gt_left {
   text-align: left;
 }
 
-#nmjqzeutic .gt_center {
+#kljtctqjvi .gt_center {
   text-align: center;
 }
 
-#nmjqzeutic .gt_right {
+#kljtctqjvi .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#nmjqzeutic .gt_font_normal {
+#kljtctqjvi .gt_font_normal {
   font-weight: normal;
 }
 
-#nmjqzeutic .gt_font_bold {
+#kljtctqjvi .gt_font_bold {
   font-weight: bold;
 }
 
-#nmjqzeutic .gt_font_italic {
+#kljtctqjvi .gt_font_italic {
   font-style: italic;
 }
 
-#nmjqzeutic .gt_super {
+#kljtctqjvi .gt_super {
   font-size: 65%;
 }
 
-#nmjqzeutic .gt_footnote_marks {
+#kljtctqjvi .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#nmjqzeutic .gt_asterisk {
+#kljtctqjvi .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#nmjqzeutic .gt_indent_1 {
+#kljtctqjvi .gt_indent_1 {
   text-indent: 5px;
 }
 
-#nmjqzeutic .gt_indent_2 {
+#kljtctqjvi .gt_indent_2 {
   text-indent: 10px;
 }
 
-#nmjqzeutic .gt_indent_3 {
+#kljtctqjvi .gt_indent_3 {
   text-indent: 15px;
 }
 
-#nmjqzeutic .gt_indent_4 {
+#kljtctqjvi .gt_indent_4 {
   text-indent: 20px;
 }
 
-#nmjqzeutic .gt_indent_5 {
+#kljtctqjvi .gt_indent_5 {
   text-indent: 25px;
 }
 
-#nmjqzeutic .katex-display {
+#kljtctqjvi .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#nmjqzeutic div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#kljtctqjvi div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -5695,21 +5692,21 @@ galah_call() |>
   </thead>
   <tbody class="gt_table_body">
     <tr><td headers="scientificName" class="gt_row gt_left">Aquila (Uroaetus) audax fleayi</td>
-<td headers="count" class="gt_row gt_right">9832</td></tr>
+<td headers="count" class="gt_row gt_right">9850</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Bettongia gaimardi</td>
-<td headers="count" class="gt_row gt_right">2791</td></tr>
+<td headers="count" class="gt_row gt_right">2792</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Bettongia gaimardi cuniculus</td>
 <td headers="count" class="gt_row gt_right">50</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Bettongia gaimardi gaimardi</td>
 <td headers="count" class="gt_row gt_right">7</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Melanodryas (Amaurodryas) vittata</td>
-<td headers="count" class="gt_row gt_right">15775</td></tr>
+<td headers="count" class="gt_row gt_right">15791</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Melanodryas (Amaurodryas) vittata kingi</td>
 <td headers="count" class="gt_row gt_right">752</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Melanodryas (Amaurodryas) vittata vittata</td>
-<td headers="count" class="gt_row gt_right">7799</td></tr>
+<td headers="count" class="gt_row gt_right">7800</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Platycercus (Platycercus) caledonicus</td>
-<td headers="count" class="gt_row gt_right">59786</td></tr>
+<td headers="count" class="gt_row gt_right">59862</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Platycercus (Platycercus) caledonicus brownii</td>
 <td headers="count" class="gt_row gt_right">478</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Platycercus (Platycercus) caledonicus caledonicus</td>
@@ -5717,9 +5714,9 @@ galah_call() |>
     <tr><td headers="scientificName" class="gt_row gt_left">Sarcophilus</td>
 <td headers="count" class="gt_row gt_right">112</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Sarcophilus harrisii</td>
-<td headers="count" class="gt_row gt_right">36942</td></tr>
+<td headers="count" class="gt_row gt_right">36975</td></tr>
     <tr><td headers="scientificName" class="gt_row gt_left">Tyto novaehollandiae castanops</td>
-<td headers="count" class="gt_row gt_right">335</td></tr>
+<td headers="count" class="gt_row gt_right">336</td></tr>
   </tbody>
   
 </table>
