@@ -156,7 +156,7 @@ collect_taxa_la <- function(.query,
                             call = rlang::caller_env()){
   search_terms <- .query$url$search_term
   result <- query_API(.query, error_call = call) 
-  
+
   # up to here
   result <- result |>
     clean_la_taxa(search_terms = search_terms,
@@ -226,18 +226,18 @@ clean_gbif_taxa <- function(result){
 clean_la_taxa <- function(result,
                           search_terms,
                           atlas){
-  purrr::map(result, function(a){
+  purrr::map(seq_along(result), .f = \(a){
 
     # capture results
-    if("_embedded" %in% names(a)) { # e.g. France
-      result_list <- a |>
+    if("_embedded" %in% names(result[[a]])) { # e.g. France
+      result_list <- result[[a]] |>
         purrr::pluck("_embedded", "taxa")
     } else {
-      if("searchResults" %in% names(a)) {
-      result_list <- a |>
-        purrr::pluck("searchResults", "results")
+      if("searchResults" %in% names(result[[a]])) {
+        result_list <- result[[a]] |>
+          purrr::pluck("searchResults", "results")
       } else { # e.g. Portugal (single result)
-        result_list <- list(a)
+        result_list <- list(result[[a]])
       }
     }
 
@@ -262,18 +262,18 @@ clean_la_taxa <- function(result,
     if(nrow(result_df) > 1 & 
        any(colnames(result_df) == "scientificName")){
       string_distances <- utils::adist(
-        tolower(search_terms), 
+        tolower(search_terms[[a]]), 
         tolower(result_df$scientificName))[1, ]
       if(any(string_distances <= 2)){
         keep_row <- which(string_distances == min(string_distances))[1]
         result_df <- result_df[keep_row, ] |>
-          dplyr::mutate(search_term = search_terms)
+          dplyr::mutate(search_term = search_terms[[a]])
       }else{
-        tibble::tibble(search_term = search_terms)
+        tibble::tibble(search_term = search_terms[[a]])
       }
     }else{
       if(nrow(result_df) < 1){
-        tibble::tibble(search_term = search_terms)
+        tibble::tibble(search_term = search_terms[[a]])
       }else{
         result_df[1, ] # this could plausibly return an arbitrary
         # row of a tibble that lacks `scientificName`,

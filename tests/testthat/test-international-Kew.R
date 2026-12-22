@@ -78,7 +78,7 @@ test_that("search_all(fields) works for Kew", {
 
 # taxonomic queries
 
-test_that("`search_taxa()` works for taxonomic queries with a single name", {
+test_that("`search_taxa()` works for a single name for Kew", {
   skip_galah()
   x <- search_taxa("Allocasuarina verticillata") |>
     skip_unavailable()
@@ -87,13 +87,27 @@ test_that("`search_taxa()` works for taxonomic queries with a single name", {
   expect_lt(ncol(x), 10)
 })
 
-test_that("`search_taxa(all_fields = TRUE)` works for taxonomic queries with a single name", {
+test_that("`search_taxa(all_fields = TRUE)` works for a single name for Kew", {
   skip_galah()
   x <- search_taxa("Eucalyptus regnans") |>
     skip_unavailable()
   expect_tibble(x)
   expect_equal(nrow(x), 1)
   expect_gt(ncol(x), 4)
+})
+
+test_that("`search_taxa()` works for multiple names for Kew", {
+  skip_galah()
+  x <- search_taxa("Myosotis antarctica", 
+    "Plantago aucklandica", 
+    "Ourisia",   # genus
+    "Ourisia madeup", # invalid name
+    "Ourisia caespitosa"
+  ) |>
+    skip_unavailable()
+  expect_tibble(x)
+  expect_equal(nrow(x), 5)
+  expect_lt(ncol(x), 10)
 })
 
 test_that("plausible but incorrect taxon names are not returned by Kew", {
@@ -217,16 +231,6 @@ test_that("`atlas_counts()` works with `identify()` for Kew", {
 #   expect_equal(names(result), c("basis_of_record", "count"))
 #   })
 
-# NOTE: Identify fails because the API returns species *within* pinus, 
-# rather than the genus itself. The api accepts a `rank` argument
-# to adjust for this, but it's inconsistent with other atlases, 
-# so `galah` doesn't have syntax for that yet. Would be possible
-# to have something like:
-#
-# request_metadata() |>
-#   identify("Pinus") 
-#   filter(rank == "genus")
-#   collect()
 test_that("`atlas_species()` works for Kew", {
   skip_galah()
   galah_config(
@@ -270,7 +274,7 @@ test_that("`atlas_media()` works for Kew", {
     directory = "temp",
     send_email = FALSE)
   x <- request_data() |>
-    identify("Quercus robur") |>
+    identify(species = "Quercus robur") |>
     filter(year >= 2020) |>
     atlas_media() |>
     skip_unavailable()

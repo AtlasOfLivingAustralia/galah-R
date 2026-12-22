@@ -12,7 +12,14 @@ test_that("`search_taxa()` works for simple queries", {
   expect_equal(nrow(x), 1)
 })
 
-test_that("`search_taxa()` works for multiple queries", {
+test_that("`search_taxa()` works for multiple queries inline", {
+  skip_galah()
+  x <- search_taxa("Eucalyptus", "Banksia", "Acacia")
+  expect_tibble(x)
+  expect_equal(nrow(x), 3)
+})
+
+test_that("`search_taxa()` works for multiple queries wrapped in `c()`", {
   skip_galah()
   x <- search_taxa(c("Eucalyptus", "Banksia", "Acacia"))
   expect_tibble(x)
