@@ -61,7 +61,6 @@ build_query <- function(identify = NULL,
     # if `geolocate` is for a point radius vs polygon/bbox
     if(!is.null(names(geolocate))){
       if(all(!is.null(geolocate$radius))) { # `galah_radius()` will always pass radius argument
-        query$q <- paste0("*:*")
         query$lon <- geolocate$lon
         query$lat <- geolocate$lat
         query$radius <- geolocate$radius      

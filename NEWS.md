@@ -1,12 +1,14 @@
 # galah 2.4-1
 
-### Improved behaviour for taxonomic searching (#322)
+### Improved taxonomic searching (#322)
 * `search_taxa()` & `identify()` now support named level searching without a tibble, e.g. `search_taxa(genus = "Crinia")`
-* Kew Data Portal gains support for searching by taxonomic levels (see previous) and `search_identifiers()` c/o ipni.org
+* Kew Data Portal gains support for searching by taxonomic levels (see previous) and `search_identifiers()` (c/o ipni.org)
 
 ### Bug fixes
-* queries no longer fail when `between()` is called within `filter()`  (#318)
-* Update lists API for Flemish Living Atlas / VBP (#321)
+* Lists and namematching APIs updated for Flemish Living Atlas / VBP (#321)
+* `glimpse()` no longer ignores `select()` (#319)
+* queries no longer fail when `between()` is called within `filter()` (#318)
+* `geolocate_radius()` no longer overwrites `filter()` statements; warnings can be en/disabled by `verbose` (#317)
 
 # galah 2.4.0
 
