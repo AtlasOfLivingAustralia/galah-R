@@ -15,7 +15,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/AtlasOfLivingAustralia/galah-R/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/AtlasOfLivingAustralia/galah-R/blob/v2.4-1/DESCRIPTION)
 
 Westgate M, Kellie D, Balasubramaniam S (2026). *galah: Biodiversity
 Data from the GBIF Node Network*. R package version 2.4-1,
