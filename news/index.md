@@ -1,6 +1,40 @@
 # Changelog
 
+## galah 2.4-1
+
+#### Improved taxonomic searching ([\#322](https://github.com/AtlasOfLivingAustralia/galah-R/issues/322))
+
+- [`search_taxa()`](https://galah.ala.org.au/R/reference/search_all.md)
+  & [`identify()`](https://rdrr.io/r/graphics/identify.html) now support
+  named level searching without a tibble,
+  e.g. `search_taxa(genus = "Crinia")`
+- Kew Data Portal gains support for searching by taxonomic levels (see
+  previous) and
+  [`search_identifiers()`](https://galah.ala.org.au/R/reference/search_all.md)
+  (c/o ipni.org)
+
+#### Bug fixes
+
+- Lists and namematching APIs updated for Flemish Living Atlas / VBP
+  ([\#321](https://github.com/AtlasOfLivingAustralia/galah-R/issues/321))
+- [`glimpse()`](https://pillar.r-lib.org/reference/glimpse.html) no
+  longer ignores
+  [`select()`](https://dplyr.tidyverse.org/reference/select.html)
+  ([\#319](https://github.com/AtlasOfLivingAustralia/galah-R/issues/319))
+- queries no longer fail when
+  [`between()`](https://dplyr.tidyverse.org/reference/between.html) is
+  called within
+  [`filter()`](https://dplyr.tidyverse.org/reference/filter.html)
+  ([\#318](https://github.com/AtlasOfLivingAustralia/galah-R/issues/318))
+- [`geolocate_radius()`](https://galah.ala.org.au/R/reference/geolocate.md)
+  no longer overwrites
+  [`filter()`](https://dplyr.tidyverse.org/reference/filter.html)
+  statements; warnings can be en/disabled by `verbose`
+  ([\#317](https://github.com/AtlasOfLivingAustralia/galah-R/issues/317))
+
 ## galah 2.4.0
+
+CRAN release: 2026-11-20
 
 #### GBIF update to Catalogue of Life taxonomy ([\#310](https://github.com/AtlasOfLivingAustralia/galah-R/issues/310))
 

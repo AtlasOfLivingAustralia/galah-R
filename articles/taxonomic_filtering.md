@@ -50,8 +50,9 @@ search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
 Where homonyms exist,
 [`search_taxa()`](https://galah.ala.org.au/R/reference/search_all.md)
 will prompt users to clarify the search term by providing one or more
-taxonomic ranks in a `tibble`. This example differentiates among the
-genus Morganella in three kingdoms:
+taxonomic ranks, either by using named ranks in your query (below), or
+by supplying a `tibble`. This example differentiates among the genus
+Morganella in three kingdoms:
 
 ``` r
 
@@ -69,7 +70,7 @@ search_taxa("Morganella") |> gt::gt()
 
 ``` r
 
-search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
+search_taxa(kingdom = "Fungi", genus = "Morganella") |> gt::gt()
 ```
 
 | search_term | scientific_name | scientific_name_authorship | taxon_concept_id | rank | match_type | issues | kingdom | phylum | class | order | family | genus |
@@ -96,7 +97,7 @@ galah_call() |>
     ## # A tibble: 1 × 1
     ##    count
     ##    <int>
-    ## 1 189490
+    ## 1 189819
 
 ``` r
 
@@ -114,16 +115,13 @@ galah_call(type = "species") |>
 ``` r
 
 galah_call() |>
-  identify(tibble(kingdom = "Fungi", genus = "Morganella")) |>
+  identify(kingdom = "Fungi", genus = "Morganella") |>
   collect() |>
   head() |> 
   gt::gt()
 ```
 
     ## Retrying in 1 seconds.
-    ## Retrying in 2 seconds.
-    ## Retrying in 4 seconds.
-    ## Retrying in 8 seconds.
 
 | recordID | scientificName | taxonConceptID | decimalLatitude | decimalLongitude | eventDate | basisOfRecord | occurrenceStatus | dataResourceName |
 |----|----|----|----|----|----|----|----|----|
@@ -151,7 +149,7 @@ galah_call() |>
     ## # A tibble: 1 × 1
     ##    count
     ##    <int>
-    ## 1 189490
+    ## 1 189819
 
 Alternatively, we could use
 [`filter()`](https://dplyr.tidyverse.org/reference/filter.html) after
@@ -172,7 +170,7 @@ galah_call() |>
     ## # A tibble: 1 × 1
     ##    count
     ##    <int>
-    ## 1 271723
+    ## 1 272138
 
 It is also possible to specify several species at once using
 [`filter()`](https://dplyr.tidyverse.org/reference/filter.html):
@@ -193,17 +191,17 @@ galah_call() |>
 
 | species               | vernacularName              | count  |
 |-----------------------|-----------------------------|--------|
-| Petroica boodang      | Scarlet Robin               | 122841 |
-| Petroica boodang      | Eastern Scarlet Robin       | 28540  |
-| Petroica boodang      | Tasmanian Scarlet Robin     | 22737  |
+| Petroica boodang      | Scarlet Robin               | 123158 |
+| Petroica boodang      | Eastern Scarlet Robin       | 28547  |
+| Petroica boodang      | Tasmanian Scarlet Robin     | 22742  |
 | Petroica boodang      | South-western Scarlet Robin | 15372  |
-| Petroica goodenovii   | Red-capped Robin            | 162435 |
-| Petroica phoenicea    | Flame Robin                 | 109288 |
-| Petroica rosea        | Rose Robin                  | 87620  |
-| Petroica rodinogaster | Pink Robin                  | 19112  |
-| Petroica rodinogaster | Tasmanian Pink Robin        | 4227   |
+| Petroica goodenovii   | Red-capped Robin            | 162602 |
+| Petroica phoenicea    | Flame Robin                 | 109536 |
+| Petroica rosea        | Rose Robin                  | 88041  |
+| Petroica rodinogaster | Pink Robin                  | 19133  |
+| Petroica rodinogaster | Tasmanian Pink Robin        | 4229   |
 | Petroica rodinogaster | Mainland Pink Robin         | 1116   |
-| Petroica multicolor   | Pacific Robin               | 6874   |
+| Petroica multicolor   | Pacific Robin               | 6878   |
 
 This can be useful in searching for paraphyletic or polyphyletic groups,
 which cannot be done using
@@ -223,12 +221,12 @@ galah_call() |>
 
 | phylum        | count    |
 |---------------|----------|
-| Arthropoda    | 12814440 |
-| Mollusca      | 2248208  |
-| Cnidaria      | 414522   |
-| Annelida      | 366344   |
-| Echinodermata | 256984   |
-| Porifera      | 164241   |
+| Arthropoda    | 13068652 |
+| Mollusca      | 2263422  |
+| Cnidaria      | 417693   |
+| Annelida      | 367173   |
+| Echinodermata | 258767   |
+| Porifera      | 164918   |
 
 ### filter(), identify(), and taxonomic ranks
 
@@ -261,8 +259,8 @@ galah_call() |>
 
 | scientificName | taxonRank | taxonRank_label | count |
 |----|----|----|----|
-| Pitta (Pitta) versicolor | species | Species | 38999 |
-| Pitta (Pitta) iris | species | Species | 8483 |
+| Pitta (Pitta) versicolor | species | Species | 39116 |
+| Pitta (Pitta) iris | species | Species | 8643 |
 | Pitta (Pitta) versicolor versicolor | subspecies | Subspecies | 4412 |
 | Pitta (Pitta) versicolor intermedia | subspecies | Subspecies | 2418 |
 | Pitta (Erythropitta) erythrogaster digglesi | subspecies | Subspecies | 1306 |
@@ -327,16 +325,16 @@ galah_call() |>
 
 | scientificName                                    | count |
 |---------------------------------------------------|-------|
-| Aquila (Uroaetus) audax fleayi                    | 9832  |
-| Bettongia gaimardi                                | 2791  |
+| Aquila (Uroaetus) audax fleayi                    | 9850  |
+| Bettongia gaimardi                                | 2792  |
 | Bettongia gaimardi cuniculus                      | 50    |
 | Bettongia gaimardi gaimardi                       | 7     |
-| Melanodryas (Amaurodryas) vittata                 | 15775 |
+| Melanodryas (Amaurodryas) vittata                 | 15791 |
 | Melanodryas (Amaurodryas) vittata kingi           | 752   |
-| Melanodryas (Amaurodryas) vittata vittata         | 7799  |
-| Platycercus (Platycercus) caledonicus             | 59786 |
+| Melanodryas (Amaurodryas) vittata vittata         | 7800  |
+| Platycercus (Platycercus) caledonicus             | 59862 |
 | Platycercus (Platycercus) caledonicus brownii     | 478   |
 | Platycercus (Platycercus) caledonicus caledonicus | 32214 |
 | Sarcophilus                                       | 112   |
-| Sarcophilus harrisii                              | 36942 |
-| Tyto novaehollandiae castanops                    | 335   |
+| Sarcophilus harrisii                              | 36975 |
+| Tyto novaehollandiae castanops                    | 336   |

@@ -13,8 +13,8 @@ It is good to use
 and
 [`search_identifiers()`](https://galah.ala.org.au/R/reference/search_all.md)
 first to check that the taxa you provide to
-[`galah_identify()`](https://galah.ala.org.au/R/reference/superseded_functions.md)
-return the correct results.
+[`identify()`](https://rdrr.io/r/graphics/identify.html) returns the
+correct results.
 
 ## Usage
 
@@ -34,11 +34,13 @@ identify(x, ...)
 
 - ...:
 
-  One or more scientific names.
+  Either one or more scientific names; one or more `rank = value` pairs;
+  or a tibble where each row is a taxonomic label and column headers are
+  the ranks associated with those labels (see examples)
 
 ## Value
 
-A `tibble` containing identified taxa.
+A `tibble` containing the search request.
 
 ## See also
 
@@ -55,9 +57,15 @@ for a detailed overview.
 
 ``` r
 if (FALSE) { # \dontrun{
-# Use `galah_identify()` to narrow your queries
+# Use `identify()` to narrow your queries:
 galah_call() |> 
   identify("Eolophus") |>
+  count() |>
+  collect()
+
+# or, for greater specificity:
+galah_call() |>
+  identify(class = "Aves", genus = "Eolophus")
   count() |>
   collect()
 

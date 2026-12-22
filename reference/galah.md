@@ -188,16 +188,19 @@ Useful links:
 ## Author
 
 **Maintainer**: Martin Westgate <martin.westgate@csiro.au>
+([ORCID](https://orcid.org/0000-0003-0854-2034))
 
 Authors:
 
 - Martin Westgate <martin.westgate@csiro.au>
+  ([ORCID](https://orcid.org/0000-0003-0854-2034))
 
 - Dax Kellie <dax.kellie@csiro.au>
-
-Other contributors:
+  ([ORCID](https://orcid.org/0000-0001-7408-273X))
 
 - Shandiya Balasubramaniam <shandiya.balasubramaniam@csiro.au>
-  \[contributor\]
+  ([ORCID](https://orcid.org/0000-0001-9928-9964))
+
+Other contributors:
 
 - Matilda Stevenson \[contributor\]
