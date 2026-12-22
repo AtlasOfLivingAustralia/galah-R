@@ -128,11 +128,7 @@ search_all <- function(type,
   check_if_missing(query)
   run_subsequent_query <- FALSE
   
-  if(type == "taxa"){
-    check_if_in_pipe(query)
-    request <- request_metadata(type = "taxa") |>
-      identify(query)
-  }else if(type == "identifiers"){
+  if(type == "identifiers"){
     request <- request_metadata() |>
       filter("identifier" == query)
   }else if(type == "media"){
@@ -198,10 +194,10 @@ search_text_cols <- function(df, query){
 #' Internal function to check for missingness
 #' @noRd
 #' @keywords Internal
-check_if_missing <- function(query,
-                             parent_function,
+check_if_missing <- function(...,
                              error_call = rlang::caller_env()) {
-  if (missing(query)) {
+  dots <- list(...)
+  if(length(dots) < 1) {
     c(
       "We didn't detect a search query.",
       i = "Try entering a string to search for matching values.") |>
@@ -210,7 +206,7 @@ check_if_missing <- function(query,
 }
 
 #' Internal function to check if `search_taxa()` has been piped in a 
-#' `galah_call()` instead of `galah_identify()`
+#' `galah_call()` instead of `identify()`
 #' @noRd
 #' @keywords Internal
 check_if_in_pipe <- function(..., 
@@ -219,7 +215,7 @@ check_if_in_pipe <- function(...,
   col_type_present <- grepl("type", names(unlist(dots)))
   if(any(col_type_present)){
     c("Can't pipe `search_taxa()` in a `galah_call()`.",
-      i = "Did you mean to use `galah_identify()`?") |>
+      i = "Did you mean to use `identify()`?") |>
       cli::cli_abort(call = error_call)
   }
 }
@@ -328,14 +324,19 @@ search_reasons <- function(query,
 #' @export
 search_taxa <- function(...,
                         all_fields = FALSE){
-  dots <- list(...)
-  if(length(dots) == 1L){
-    if(inherits(dots[[1]], "data.frame")){
-      search_all("taxa", dots[[1]], all_fields)
-    }else{
-      search_all("taxa", dots, all_fields)
-    }
-  }else{
-    search_all("taxa", dots, all_fields)
+  
+  check_if_missing(...)
+  check_if_in_pipe(...)
+
+  request <- request_metadata(type = "taxa") |>
+    identify(...)
+
+  # add all_fields if requested
+  if(isTRUE(all_fields)){
+    request <- request |>
+      dplyr::select(tidyselect::everything())
   }
+
+  collect(request)
+
 }

@@ -7,6 +7,8 @@ collect_taxa <- function(.query,
     collect_taxa_namematching(.query, call = call) # Australia, Spain, Sweden
   }else if(stringr::str_detect(.query$url$url[1], "api.gbif.org")){
     collect_taxa_gbif(.query, call = call)
+  }else if(stringr::str_detect(.query$url$url[1], "ipni.org")){
+    collect_taxa_ipni(.query, call = call) # some, but not all, Kew APIs
   }else{
     collect_taxa_la(.query, call = call)  # tested for Austria, UK 
   }
@@ -60,41 +62,6 @@ collect_taxa_namematching <- function(.query,
     parse_select(.query)
 }
 
-#' Internal function to `collect()` taxa for other living atlases
-#' @noRd
-#' @keywords Internal
-collect_taxa_la <- function(.query,
-                            call = rlang::caller_env()){
-
-  search_terms <- .query$url$search_term
-  result <- query_API(.query, error_call = call) |>
-    clean_la_taxa(search_terms = search_terms,
-                  atlas = .query$atlas) |>
-    dplyr::bind_rows()
-  if(ncol(result) > 1){
-    name <- switch(.query$atlas,
-                   "Portugal" = "usageKey",
-                   "guid")
-    result <- result |>
-      dplyr::filter(!duplicated({{name}})) |>
-      dplyr::mutate("search_term" = search_terms)
-  }
-
-  # ensure names won't be repeated once corrected
-  col_names <- colnames(result)
-  col_names_snake <- camel_to_snake_case(col_names)
-  col_duplicates <- duplicated(col_names_snake)
-  if(any(col_duplicates)){
-    result <- result[, !col_duplicates]
-  }
-  colnames(result) <- col_names_snake[!col_duplicates]
-
-  # clean and share
-  result |>
-    parse_rename(.query) |>
-    parse_select(.query)
-}
-
 #' Internal function to `collect()` taxa for GBIF
 #' @noRd
 #' @keywords Internal
@@ -135,6 +102,101 @@ clean_gbif_taxon_key <- function(df, .query){
   }
 }
 
+#' Internal function to `collect()` taxa for IPNI/Kew
+#' @noRd
+#' @keywords Internal
+collect_taxa_ipni <- function(.query,
+                              call = rlang::caller_env()){
+  # get objects
+  search_terms <- .query$url$search_term
+  result <- query_API(.query, error_call = call)
+  
+  # convert to a tibble
+  result_df <- result[[1]]$results |>
+    purrr::map(build_tibble_from_nested_list) |>
+    dplyr::bind_rows() |>
+    parse_rename(.query) |>
+    parse_select(.query)
+
+  # then filter this object
+  # first find user-supplied information
+  source_df <- .query$request$identify
+  source_rank <- colnames(source_df)[ncol(source_df)] |>
+    tolower()
+  source_value <- tolower(source_df[[source_rank]][1])
+
+  # check if any of the returned ranks (approximately) match supplied rank
+  # note rank is only given with 3-4 characters followed by `.`, hence `substr()`
+  rank_match <- substr(result_df$rank, 1, 3) == substr(source_rank, 1, 3)
+
+  # check that the result has the same label in the relevant column
+  result_ranks <- result_df[[source_rank]]
+  if(length(result_ranks > 0)){
+    result_values <- tolower(result_ranks)
+    value_match <- result_values == source_value
+  }else{
+    value_match <- rep(FALSE, times = nrow(result_df))
+  }
+
+  # only matches in both fields are accepted
+  combined_match <- value_match & rank_match
+  
+  if(any(combined_match)){
+    result_df[which(combined_match)[1], ] |>
+      dplyr::mutate(search_term = search_terms, .before = 1)
+  }else{
+    tibble::tibble(search_term = search_terms)
+  }
+}
+
+#' Internal function to `collect()` taxa for other living atlases
+#' @noRd
+#' @keywords Internal
+collect_taxa_la <- function(.query,
+                            call = rlang::caller_env()){
+  search_terms <- .query$url$search_term
+  result <- query_API(.query, error_call = call) 
+  
+  # up to here
+  result <- result |>
+    clean_la_taxa(search_terms = search_terms,
+                  atlas = .query$atlas) |>
+    dplyr::bind_rows()
+
+  if(ncol(result) > 1){
+    name <- switch(.query$atlas,
+                   "Portugal" = "usageKey",
+                   "guid")
+    result <- result |>
+      dplyr::filter(!duplicated({{name}}))
+  }
+
+  # ensure names won't be repeated once case is changed
+  col_names <- colnames(result)
+  col_names_snake <- camel_to_snake_case(col_names)
+  col_duplicates <- duplicated(col_names_snake)
+  if(any(col_duplicates)){
+    result <- result[, !col_duplicates]
+  }
+  colnames(result) <- col_names_snake[!col_duplicates]
+
+  # ensure names won't be repeated once renamed
+  col_names <- colnames(result)
+  re_names <- lookup_rename_columns_taxa()
+  rename_check <- re_names %in% col_names
+  if(any(rename_check)){
+    new_names <- names(re_names[rename_check])
+    remove_check <- new_names %in% col_names
+    if(any(remove_check)){
+      result <- result[, col_names != new_names[remove_check]]
+    }
+  }
+
+  # clean and share
+  result |>
+    parse_rename(.query) |>
+    parse_select(.query)
+}
 
 #' Internal function to do cleaning for GBIF
 #' @param result a list from a taxonomic web service
@@ -168,56 +230,43 @@ clean_la_taxa <- function(result,
 
     # capture results
     if("_embedded" %in% names(a)) { # e.g. France
-      list_of_results <- a |>
+      result_list <- a |>
         purrr::pluck("_embedded", "taxa")
     } else {
       if("searchResults" %in% names(a)) {
-      list_of_results <- a |>
+      result_list <- a |>
         purrr::pluck("searchResults", "results")
       } else { # e.g. Portugal (single result)
-        list_of_results <- list(a)
+        result_list <- list(a)
       }
     }
 
-    # find best string match to search term
-    if (length(list_of_results) > 1) { # i.e. more than one match
-      if ("name" %in% list_of_results[[1]]) {
-        taxon_names <- purrr::map(list_of_results, 
-                                  function(b){b$name}) |>
-          unlist()
-      } else { # e.g. France
-        taxon_names <- purrr::map(list_of_results, 
-                                  function(b){b$scientificName}) |>
-          unlist()
+    # convert to tibble
+    result_df <- result_list |>
+      purrr::map(rename_empty_fields) |>
+      dplyr::bind_rows() 
+
+    # ensure that scientificName is present
+    col_names <- colnames(result_df)
+    if(!any(col_names == "scientificName") & any(col_names == "name")){
+      result_df <- dplyr::rename(result_df, scientificName = name)
+    }
+
+    # calculate closest match, and return nothing if no match given
+    if(nrow(result_df) > 1){
+      string_distances <- utils::adist(
+        tolower(search_terms), 
+        tolower(result_df$scientificName))[1, ]
+      if(any(string_distances <= 2)){
+        keep_row <- which(string_distances == min(string_distances))[1]
+        result_df <- result_df[keep_row, ] |>
+          dplyr::mutate(search_term = search_terms)
+      }else{
+        tibble::tibble(search_term = search_terms)
       }
-        string_distances <- utils::adist(
-          tolower(search_terms), 
-          tolower(taxon_names))[1, ]
-        min_distance <- which(string_distances == min(string_distances))
-        
-        if (length(min_distance) > 1) { # i.e. 2+ identical entries
-          json_length <- lengths(list_of_results)
-          min_length <- which(string_distances == min(string_distances))[1] 
-          # NOTE: [1] added above to ensure uniqueness
-          # i.e. if multiple answers have the same amount of data, we pick the first
-          list_of_results <- list_of_results[[min_length]]
-        } else {
-          list_of_results <- list_of_results[[min_distance]]
-        }
+    }else{
+      tibble::tibble(search_term = search_terms)
     }
-    
-    # unlist if necessary
-    if (any(atlas %in% c("France", "Portugal"))) {
-      list_of_results <- list_of_results |> 
-        unlist()
-    }
-
-    # if any missing names, remove
-    if(any(names(list_of_results) == "")){
-      list_of_results <- list_of_results[names(list_of_results) != ""]
-    }
-
-    list_of_results
   })
 }
 
@@ -226,11 +275,19 @@ clean_la_taxa <- function(result,
 #' @keywords Internal
 collect_identifiers <- function(.query,
                                 call = rlang::caller_env()){
+
   search_terms <- .query$url$search_term
   result <- query_API(.query, error_call = call) |>
-    purrr::map(tidy_list_columns) |>
+    purrr::map(build_tibble_from_nested_list) |>
     dplyr::bind_rows()
   
+  # Kew labels IPNI ID as `fqId`, and something else as `taxonConceptID`
+  if(.query$atlas == "Kew"){
+    result <- result |>
+      dplyr::select(-"id") # this is incorrectly renamed to `taxonConceptID`
+  }
+
+  # some APIs return multiple results per ID
   if(any(colnames(result) == "taxonConceptID")){
     result <- result |>
       dplyr::filter(!duplicated(result$taxonConceptID))
@@ -238,10 +295,9 @@ collect_identifiers <- function(.query,
 
   if(!any(colnames(result) == "success")){ # GBIF doesn't indicate success
     # we avoid `.query$atlas == "Global"` here because other atlases use GBIF APIs
-    result$success <- TRUE
     result <- result |>
-      dplyr::relocate("success", .before = 1) |>
-      parse_rename(.query)
+      dplyr::mutate(success = TRUE) |>
+      dplyr::relocate(success, .before = 1)
   }
   
   result <- result |>

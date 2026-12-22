@@ -19,7 +19,15 @@ test_that("`search_taxa()` works for multiple queries", {
   expect_equal(nrow(x), 3)
 })
 
-test_that("`search_taxa()` handles data.frame input", {
+test_that("`search_taxa()` handles named input", {
+  skip_galah()
+  x <- search_taxa(class = "Aves", genus = "Eolophus")
+  expect_tibble()
+  expect_equal(nrow(x), 1)
+  expect_equal(x$search_term, "Aves_Eolophus")
+})
+
+test_that("`search_taxa()` handles `data.frame` input", {
   skip_galah()
   test_df <- data.frame(genus = c("Banksia", "Microseris"),
                         kingdom = "Plantae")

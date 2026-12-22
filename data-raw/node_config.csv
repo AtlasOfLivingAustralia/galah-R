@@ -136,11 +136,13 @@ Kew,files/media,https://images.data.kew.org/image/{id}/{size},TRUE
 Kew,metadata/assertions,https://records-ws.data.kew.org/assertions/codes,TRUE
 Kew,metadata/fields,https://records-ws.data.kew.org/index/fields,TRUE
 Kew,metadata/fields-unnest,https://records-ws.data.kew.org/occurrences/facets,TRUE
+Kew,metadata/identifiers,https://www.ipni.org/api/1/n/{id},TRUE
 Kew,metadata/lists,https://lists.data.kew.org/ws/speciesList,TRUE
 Kew,metadata/lists-unnest,https://lists.data/kew.org/ws/speciesListItems/{list_id},TRUE
 Kew,metadata/media,https://images.data.kew.org/ws/image/{id},TRUE
 Kew,metadata/reasons,https://logger.data.kew.org/service/logger/reasons,TRUE
 Kew,metadata/taxa-single,https://species-ws.data.kew.org/search?q={name}&pageSize=5,TRUE
+Kew,metadata/taxa-multiple,https://www.ipni.org/api/1/search,TRUE
 Kew,metadata/taxa-unnest,https://species-ws.data.kew.org/childConcepts/{id},TRUE
 Portugal,data/occurrences,https://registos-ws.gbif.pt/occurrences/offline/download,FALSE
 Portugal,data/occurrences-count,https://registos-ws.gbif.pt/occurrences/search,TRUE

@@ -212,9 +212,12 @@ lookup_select_columns_taxa_unnest <- function(){
 lookup_rename_columns <- function(type){
   switch(type, 
          "assertions" = c("id" = "name"),
-         "identifiers" = c("taxonConceptID" = "key",
-                           "taxonConceptID" = "id",
-                           "scientificName" = "label",
+         "identifiers" = c("taxon_concept_id" = "key",
+                           "taxon_concept_id" = "id",
+                           "taxon_concept_id" = "fq_id",
+                           "scientific_name" = "label",
+                           "scientific_name" = "name",
+                           "scientific_name_authorship" = "publishing_author",
                            "authority" = "link"),
          "identifiers-unnest" = c("taxon_concept_id" = "guid",
                                   "taxon_concept_id" = "id",
@@ -223,24 +226,36 @@ lookup_rename_columns <- function(type){
          "lists" = c("species_list_uid" = "data_resource_uid"),
          "lists-unnest" = c("taxon_concept_id" = "lsid"),
          "media" = c("media_id" = "image_identifier"),
-         "taxa" = c("class" = "classs",
-                    "taxon_concept_id" = "usage_key",
-                    "taxon_concept_id" = "guid",
-                    "taxon_concept_id" = "reference_id",
-                    "taxon_concept_id" = "key",
-                    "genus" = "genus_name",
-                    "family" = "family_name",
-                    "order" = "order_name",
-                    "phylum" = "phylum_name",
-                    "kingdom" = "kingdom_name",
-                    "rank" = "rank_name",
-                    "vernacular_name" = "french_vernacular_name"),
+         "taxa" = lookup_rename_columns_taxa(),
          "taxa-unnest" = c("taxon_concept_id" = "guid",
                            "taxon_concept_id" = "id",
                            "parent_taxon_concept_id" = "parent_id",
                            "parent_taxon_concept_id" = "parent_guid"),
          NULL
   )
+}
+
+#' Rename columns for taxononmic queries
+#' Placed outside `lookup_rename_columns()` as also called
+#' for checking purposes by `parse_rename()`
+#' @noRd
+#' @keywords Internal
+lookup_rename_columns_taxa <- function(){
+  c("class" = "classs",
+    "taxon_concept_id" = "usage_key",
+    "taxon_concept_id" = "guid",
+    "taxon_concept_id" = "reference_id",
+    "taxon_concept_id" = "key",
+    "taxon_concept_id" = "fqId",
+    "scientific_name" = "name",
+    "scientific_name_authorship" = "publishingAuthor",
+    "genus" = "genus_name",
+    "family" = "family_name",
+    "order" = "order_name",
+    "phylum" = "phylum_name",
+    "kingdom" = "kingdom_name",
+    "rank" = "rank_name",
+    "vernacular_name" = "french_vernacular_name")
 }
 
 ##---------------------------------------------------------------

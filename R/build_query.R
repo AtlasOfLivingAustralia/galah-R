@@ -163,6 +163,10 @@ build_taxa_query <- function(ids, atlas) {
 #' @noRd
 #' @keywords Internal
 build_tibble_from_nested_list <- function(result){
+
+  # check and fill missing names
+  result <- rename_empty_fields(result)
+
   # handle normal columns
   source_tibble <- purrr::map(result, function(a){
     if(is.null(a)){
@@ -176,6 +180,7 @@ build_tibble_from_nested_list <- function(result){
     }
   }) |>
     tibble::as_tibble()
+  
   # handle nested columns
   list_cols <- purrr::map(result, 
                           function(a){is.list(a) & length(a) > 0}) |>
@@ -193,6 +198,18 @@ build_tibble_from_nested_list <- function(result){
     }
   }
   return(source_tibble)
+}
+
+#' Internal function to add names to unnamed json fields
+#' @noRd
+#' @keywords Internal
+rename_empty_fields <- function(x){
+  empty_check <- names(x) == ""
+  if(any(empty_check)){
+    empty_cols <- which(empty_check)
+    names(x)[empty_cols] <- glue::glue("column_{empty_cols}")
+  }
+  x
 }
 
 #' Build a valid wkt string from a spatial polygon

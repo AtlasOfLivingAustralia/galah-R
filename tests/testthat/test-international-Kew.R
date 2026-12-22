@@ -76,17 +76,82 @@ test_that("search_all(fields) works for Kew", {
   expect_tibble(x)
 })
 
-test_that("search_all(taxa) works for Kew", {
+# taxonomic queries
+
+test_that("`search_taxa()` works for taxonomic queries with a single name", {
   skip_galah()
-  x <- search_all(taxa, "Acer") |>
+  x <- search_taxa("Allocasuarina verticillata") |>
     skip_unavailable()
-  expect_gte(nrow(x), 1)
-  expect_tibble(x)
+  expect_tibble()
+  expect_equal(nrow(x), 1)
+  expect_lt(ncol(x), 10)
 })
 
-test_that("search_all(identifiers) unavailable for Kew", {
-  x <- search_all(identifiers, "359") |>
-    expect_error(label = "No API is available for type `metadata/identifiers`")
+test_that("`search_taxa(all_fields = TRUE)` works for taxonomic queries with a single name", {
+  skip_galah()
+  x <- search_taxa("Eucalyptus regnans") |>
+    skip_unavailable()
+  expect_tibble()
+  expect_gt(ncol(x), 10)
+})
+
+test_that("plausible but incorrect taxon names are not returned by Kew", {
+  skip_galah()
+  x <- search_taxa("Ourisia madeup") |>
+    skip_unavailable()
+  expect_tibble()
+  expect_equal(nrow(x), 1)
+  expect_equal(ncol(x), 1)
+  expect_equal(colnames(x), "search_term")
+  expect_equal(x$search_term, "Ourisia madeup")
+})
+
+test_that("inexact matches are not returned for Kew", {
+  skip_galah()
+  x <- search_taxa("Pinus") |>
+    skip_unavailable()
+  expect_equal(nrow(x), 1)
+  expect_equal(ncol(x), 1)
+  expect_equal(colnames(x), "search_term")
+  expect_equal(x$search_term, "Pinus")
+})
+
+test_that("specifying taxonomic rank works for Kew", {
+  skip_galah()
+  x <- search_taxa(genus = "pinus") |>
+    skip_unavailable()
+  expect_equal(nrow(x), 1)
+  expect_gt(ncol(x), 2)
+  expect_contains(colnames(x), 
+    c("taxon_concept_id", "scientific_name"))
+
+  y <- search_all(identifiers, x$taxon_concept_id) |>
+    skip_unavailable()
+  expect_tibble(y)
+  expect_contains(colnames(y),
+    c("taxon_concept_id", "scientific_name", "scientific_name_authorship"))
+  expect_equal(x$taxon_concept_id, y$taxon_concept_id)
+})
+
+test_that("request_metadata() |> unnest() works for type = 'taxa' at Kew", {
+  skip_galah()
+  lookup <- search_taxa(genus = "Allocasuarina")
+  x <- request_metadata() |>
+    filter(taxa == lookup$taxon_concept_id) |>
+    unnest() |>
+    collect()  |>
+    skip_unavailable()
+  expect_tibble()
+  expect_gt(nrow(x), 10)
+  expect_equal(ncol(x), 4)
+
+  y <- request_metadata() |>
+    identify(genus = "Allocasuarina") |>
+    unnest() |>
+    collect() |>
+    skip_unavailable()
+  expect_tibble(y)
+  expect_equal(x, y)
 })
 
 ## Currently failing; API exists but doesn't return data

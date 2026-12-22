@@ -128,17 +128,17 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Martin Westgate \email{martin.westgate@csiro.au}
+\strong{Maintainer}: Martin Westgate \email{martin.westgate@csiro.au} (\href{https://orcid.org/0000-0003-0854-2034}{ORCID})
 
 Authors:
 \itemize{
-  \item Martin Westgate \email{martin.westgate@csiro.au}
-  \item Dax Kellie \email{dax.kellie@csiro.au}
+  \item Martin Westgate \email{martin.westgate@csiro.au} (\href{https://orcid.org/0000-0003-0854-2034}{ORCID})
+  \item Dax Kellie \email{dax.kellie@csiro.au} (\href{https://orcid.org/0000-0001-7408-273X}{ORCID})
+  \item Shandiya Balasubramaniam \email{shandiya.balasubramaniam@csiro.au} (\href{https://orcid.org/0000-0001-9928-9964}{ORCID})
 }
 
 Other contributors:
 \itemize{
-  \item Shandiya Balasubramaniam \email{shandiya.balasubramaniam@csiro.au} [contributor]
   \item Matilda Stevenson [contributor]
 }
 

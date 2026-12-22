@@ -8,21 +8,30 @@
 #' with pipes to provide data only for the biological group of interest. 
 #' 
 #' It is good to use [search_taxa()] and [search_identifiers()] 
-#' first to check that the taxa you provide to `galah_identify()` return the 
+#' first to check that the taxa you provide to `identify()` returns the 
 #' correct results.
 #' @name identify.data_request
 #' @order 1
 #' @param x An object of class `data_request` or `metadata_request`.
-#' @param ... One or more scientific names.
-#' @return A `tibble` containing identified taxa.
+#' @param ... Either one or more scientific names; one or more 
+#' `rank = value` pairs; or a tibble where each row is
+#' a taxonomic label and column headers are the ranks associated with those
+#' labels (see examples)
+#' @return A `tibble` containing the search request.
 #' @seealso \code{\link[=filter.data_request]{filter()}} or [geolocate()] for 
 #' other ways to filter a query. You can also use [search_taxa()] to check that 
 #' supplied names are being matched correctly on the server-side; see 
 #' [taxonomic_searches] for a detailed overview.
 #' @examples \dontrun{
-#' # Use `galah_identify()` to narrow your queries
+#' # Use `identify()` to narrow your queries:
 #' galah_call() |> 
 #'   identify("Eolophus") |>
+#'   count() |>
+#'   collect()
+#' 
+#' # or, for greater specificity:
+#' galah_call() |>
+#'   identify(class = "Aves", genus = "Eolophus")
 #'   count() |>
 #'   collect()
 #' 
@@ -42,7 +51,8 @@ identify.data_request <- function(x, ...){
   }else{
     if(inherits(dots_initial[[1]], "data.frame") & length(dots_initial) == 1){
       result <- dots_initial[[1]]
-      
+    }else if(length(names(dots_initial)) > 0){ # named object
+      result <- tibble::as_tibble(dots_initial)
     }else{
       result <- tibble::tibble("search_term" = unlist(dots_initial))
     }
