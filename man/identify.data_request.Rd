@@ -12,10 +12,13 @@
 \arguments{
 \item{x}{An object of class \code{data_request} or \code{metadata_request}.}
 
-\item{...}{One or more scientific names.}
+\item{...}{Either one or more scientific names; one or more
+\code{rank = value} pairs; or a tibble where each row is
+a taxonomic label and column headers are the ranks associated with those
+labels (see examples)}
 }
 \value{
-A \code{tibble} containing identified taxa.
+A \code{tibble} containing the search request.
 }
 \description{
 When conducting a search or creating a data query, it is common to identify
@@ -25,14 +28,20 @@ a data query. Users to pass scientific names or taxonomic identifiers
 with pipes to provide data only for the biological group of interest.
 
 It is good to use \code{\link[=search_taxa]{search_taxa()}} and \code{\link[=search_identifiers]{search_identifiers()}}
-first to check that the taxa you provide to \code{galah_identify()} return the
+first to check that the taxa you provide to \code{identify()} returns the
 correct results.
 }
 \examples{
 \dontrun{
-# Use `galah_identify()` to narrow your queries
+# Use `identify()` to narrow your queries:
 galah_call() |> 
   identify("Eolophus") |>
+  count() |>
+  collect()
+
+# or, for greater specificity:
+galah_call() |>
+  identify(class = "Aves", genus = "Eolophus")
   count() |>
   collect()
 

@@ -18,6 +18,7 @@
 #' }
 #' @export
 atlas_citation <- function(data) {
+
   # get basic information from file
   modified_date <- attributes(data)$modified_date
   if(is.null(modified_date)){
@@ -29,27 +30,8 @@ atlas_citation <- function(data) {
   citation <- attributes(data)$citation
   # search_url <- attributes(data)$search_url
   
-  # get existing citation info
-  r_citation <- citation() |>
-    print(style = 'text') |> 
-    utils::capture.output() |>
-    glue::glue_collapse(sep = " ")
-  package_version <- utils::packageDescription("galah")[["Version"]]
-  galah_citation <- c("Westgate M, Kellie D, Stevenson M & Newman P (2025):",
-                      "_galah: Biodiversity Data from the GBIF Node Network_.",
-                      glue::glue("R package version {package_version}"),
-                      "doi: 10.32614/CRAN.package.galah") |>
-    glue::glue_collapse(sep = " ")
-  
   # ask users to cite galah and R
-  suffix_text <-  glue::glue("
-  
-  Please consider citing R & galah, in addition to your dataset:
-       
-         {r_citation}
-         
-         {galah_citation}")
-  
+  suffix_text <-  default_citation()
   
   # set case when DOI is missing
   if(!is.null(doi)) {
@@ -58,11 +40,11 @@ atlas_citation <- function(data) {
       result <- glue::glue("
       The citation for this dataset is:
       
-         Atlas of Living Australia ({modified_date}) Occurrence download {doi}
+        Atlas of Living Australia ({modified_date}) Occurrence download {doi}
       
       {suffix_text}
-         
-       ")
+        
+      ")
       cli::cli_text(result)
       invisible(result)
     # GBIF
@@ -70,11 +52,11 @@ atlas_citation <- function(data) {
       result <- glue::glue("
       The citation for this dataset is:
       
-         GBIF.org ({modified_date}) GBIF Occurrence Download {doi}
+        GBIF.org ({modified_date}) GBIF Occurrence Download {doi}
       
       {suffix_text}
-         
-       ")
+        
+      ")
       cli::cli_text(result)
       invisible(result)
     # Unknown
@@ -92,11 +74,11 @@ atlas_citation <- function(data) {
       The citation for this dataset is:
       
                         {citation}
-           
-       {suffix_text}
-       ")
-       cli::cli_text(result)
-       invisible(result)
+          
+      {suffix_text}
+      ")
+      cli::cli_text(result)
+      invisible(result)
     }else{
       bullets <- c(
         "This dataset does not have any citation information attached.",
@@ -106,4 +88,44 @@ atlas_citation <- function(data) {
       invisible(bullets)
     }
   }
+}
+
+#' Simple citation when no data are given
+#' @noRd
+#' @keywords Internal
+default_citation <- function(){
+  # get existing citation info
+  r_citation <- utils::citation() |>
+    print(style = 'text') |> 
+    utils::capture.output() |>
+    glue::glue_collapse(sep = " ")
+
+  # rebuild citation
+  galah_citation <- galah_bibentry() |>
+    print(style = 'text') |> 
+    utils::capture.output()
+
+  glue::glue("
+  
+  Please consider citing R & galah, in addition to your dataset:
+       
+         {r_citation}
+         
+         {galah_citation}")
+}
+
+#' Internal function to generate a citation from DESCRIPTION
+#' Aim is to duplicate behaviour of `citation(auto = meta)`, 
+#' which is used by `inst/CITATION`
+#' @noRd
+#' @keywords Internal
+galah_bibentry <- function(){
+  description <- utils::packageDescription("galah")
+  utils::bibentry(
+    bibtype = "Manual",
+    author = eval(parse(text = description[["Authors@R"]])),
+    year = format(Sys.Date(), "%Y"),
+    title = description$Title,
+    note = glue::glue("R package version {description[['Version']]}"),
+    url = "https://CRAN.R-project.org/package=galah")
 }

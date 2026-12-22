@@ -78,11 +78,10 @@ search_taxa("reptilia", "mammalia")
 search_taxa("Acanthocladium F.Muell")
 
 # Specify taxonomic levels in a tibble using "specificEpithet"
-search_taxa(tibble::tibble(
-  class = "aves", 
+search_taxa(class = "aves", 
   family = "pardalotidae", 
   genus = "pardalotus", 
-  specificEpithet = "punctatus"))
+  specificEpithet = "punctatus")
 
 # Specify taxonomic levels in a tibble using "scientificName"                    
 search_taxa(tibble::tibble(

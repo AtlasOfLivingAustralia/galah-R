@@ -12,14 +12,29 @@ test_that("`search_taxa()` works for simple queries", {
   expect_equal(nrow(x), 1)
 })
 
-test_that("`search_taxa()` works for multiple queries", {
+test_that("`search_taxa()` works for multiple queries inline", {
+  skip_galah()
+  x <- search_taxa("Eucalyptus", "Banksia", "Acacia")
+  expect_tibble(x)
+  expect_equal(nrow(x), 3)
+})
+
+test_that("`search_taxa()` works for multiple queries wrapped in `c()`", {
   skip_galah()
   x <- search_taxa(c("Eucalyptus", "Banksia", "Acacia"))
   expect_tibble(x)
   expect_equal(nrow(x), 3)
 })
 
-test_that("`search_taxa()` handles data.frame input", {
+test_that("`search_taxa()` handles named input", {
+  skip_galah()
+  x <- search_taxa(class = "Aves", genus = "Eolophus")
+  expect_tibble(x)
+  expect_equal(nrow(x), 1)
+  expect_equal(x$search_term[[1]], "Aves_Eolophus")
+})
+
+test_that("`search_taxa()` handles `data.frame` input", {
   skip_galah()
   test_df <- data.frame(genus = c("Banksia", "Microseris"),
                         kingdom = "Plantae")

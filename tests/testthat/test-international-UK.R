@@ -176,9 +176,10 @@ test_that("`atlas_species()` works for United Kingdom", {
     run_checks = TRUE,
     download_reason_id = 10,
     send_email = FALSE)
-  x <- galah_call() |>
-      identify("Canidae") |>
-      atlas_species()
+  x <- galah_call(type = "species") |>
+    identify("Canidae") |>
+    collect() |>    
+    skip_if_unavailable()
   expect_tibble(x)
   expect_gte(nrow(x), 1)
   expect_gte(ncol(x), 1)

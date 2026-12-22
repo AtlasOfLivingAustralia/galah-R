@@ -124,39 +124,42 @@ search_all <- function(type,
     }
     check_type_valid(type, valid_types)   
   }
-  
-  check_if_missing(query)
-  run_subsequent_query <- FALSE
-  
+
+  # check for missing queries
+  if(missing(query)){
+    c(
+      "We didn't detect a search query.",
+      i = "Try entering a string to search for matching values.") |>
+    cli::cli_abort(call = rlang::caller_env())
+  }
+
+  # add a specific exception for `search_taxa()`, due to behaviour of `identify()`
   if(type == "taxa"){
-    check_if_in_pipe(query)
-    request <- request_metadata(type = "taxa") |>
-      identify(query)
-  }else if(type == "identifiers"){
-    request <- request_metadata() |>
-      filter("identifier" == query)
-  }else if(type == "media"){
-    request <- request_metadata() |>
-      filter("media" == query)
+    search_taxa(query, all_fields = all_fields)
   }else{
-    request <- request_metadata(type = type)
-    run_subsequent_query <- TRUE
-  }
-  
-  # add all_fields if requested
-  if(isTRUE(all_fields)){
-    request <- request |>
-      dplyr::select(tidyselect::everything())
-  }
-  
-  # collect the supplied `request`
-  result <- collect(request)
-  
-  # add search, or not, depending on behaviour
-  if(isTRUE(run_subsequent_query) & nrow(result) > 0){
-    search_text_cols(result, query)  
-  }else{
-    result
+    run_subsequent_query <- ifelse(type %in% c("taxa", "identifiers", "media"),
+      FALSE, TRUE)
+
+    request <- switch(type,
+      "identifiers" = request_metadata() |> filter("identifier" == query),
+      "media" = request_metadata() |> filter("media" == query),
+      request_metadata(type = type))
+
+    # add all_fields if requested
+    if(isTRUE(all_fields)){
+      request <- request |>
+        dplyr::select(tidyselect::everything())
+    }
+    
+    # collect the supplied `request`
+    result <- collect(request)
+    
+    # add search, or not, depending on behaviour
+    if(isTRUE(run_subsequent_query) & nrow(result) > 0){
+      search_text_cols(result, query)  
+    }else{
+      result
+    }
   }
 }
 
@@ -195,22 +198,8 @@ search_text_cols <- function(df, query){
   return(result)
 }
 
-#' Internal function to check for missingness
-#' @noRd
-#' @keywords Internal
-check_if_missing <- function(query,
-                             parent_function,
-                             error_call = rlang::caller_env()) {
-  if (missing(query)) {
-    c(
-      "We didn't detect a search query.",
-      i = "Try entering a string to search for matching values.") |>
-    cli::cli_abort(call = error_call)
-  }
-}
-
 #' Internal function to check if `search_taxa()` has been piped in a 
-#' `galah_call()` instead of `galah_identify()`
+#' `galah_call()` instead of `identify()`
 #' @noRd
 #' @keywords Internal
 check_if_in_pipe <- function(..., 
@@ -219,7 +208,7 @@ check_if_in_pipe <- function(...,
   col_type_present <- grepl("type", names(unlist(dots)))
   if(any(col_type_present)){
     c("Can't pipe `search_taxa()` in a `galah_call()`.",
-      i = "Did you mean to use `galah_identify()`?") |>
+      i = "Did you mean to use `identify()`?") |>
       cli::cli_abort(call = error_call)
   }
 }
@@ -328,14 +317,33 @@ search_reasons <- function(query,
 #' @export
 search_taxa <- function(...,
                         all_fields = FALSE){
+
+  check_if_missing(...)
+  check_if_in_pipe(...)
+
+  request <- request_metadata(type = "taxa") |>
+    identify(...)
+
+  # add all_fields if requested
+  if(isTRUE(all_fields)){
+    request <- request |>
+      dplyr::select(tidyselect::everything())
+  }
+
+  collect(request)
+
+}
+
+#' Internal function to check for missingness
+#' @noRd
+#' @keywords Internal
+check_if_missing <- function(...,
+                             error_call = rlang::caller_env()) {
   dots <- list(...)
-  if(length(dots) == 1L){
-    if(inherits(dots[[1]], "data.frame")){
-      search_all("taxa", dots[[1]], all_fields)
-    }else{
-      search_all("taxa", dots, all_fields)
-    }
-  }else{
-    search_all("taxa", dots, all_fields)
+  if(length(dots) < 1) {
+    c(
+      "We didn't detect a search query.",
+      i = "Try entering a string to search for matching values.") |>
+    cli::cli_abort(call = error_call)
   }
 }

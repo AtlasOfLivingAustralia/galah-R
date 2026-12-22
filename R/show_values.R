@@ -106,9 +106,15 @@ show_values <- function(df,
 #' @rdname show_values
 #' @export search_values
 search_values <- function(df, query) {
-  
+
   values_lookup <- show_values(df)
-  check_if_missing(query)
+
+  if(missing(query)){
+    c(
+      "We didn't detect a search query.",
+      i = "Try entering a string to search for matching values.") |>
+    cli::cli_abort(call = rlang::caller_env())
+  }
   
   values_lookup |>
     search_text_cols(query = query)

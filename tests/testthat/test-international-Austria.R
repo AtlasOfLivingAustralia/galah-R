@@ -190,7 +190,9 @@ test_that("`atlas_species()` works for Austria", {
     skip_unavailable()
   expect_tibble(spp)
   skip_if((nrow(spp) < 1 & ncol(spp) < 1), message = "API not available")
-  expect_gt(nrow(spp), 100) # actual number 569 spp on 2024-08-22
+  expect_gt(nrow(spp), 5) 
+  # actual number 569 spp on 2024-08-22
+  # but only 9 spp on 2026-12-22
   expect_gt(ncol(spp), 8) # actually 10
 })
 

@@ -34,8 +34,8 @@ capture_taxa_single <- function(.query, call = rlang::caller_env()){
                     name = terms_formatted,
                     error_call = call)
   
-  # For GBIF (only), switch to CoL taxonomy
-  if(.query$atlas == "Global"){
+  # For those using CoL taxonomy (GBIF and VBP) swap to new taxonomy
+  if(stringr::str_detect(url[[1]], "api.gbif.org/v2/species")){
     url <- glue::glue("{url}&checklistKey={gbif_checklistKey()}")
   }
   
@@ -113,8 +113,8 @@ capture_taxa_multiple <- function(.query, call = rlang::caller_env()){
                      }) |>
     unlist()
 
-  # For GBIF (only), switch to CoL taxonomy
-  if(.query$atlas == "Global"){
+  # switch to CoL taxonomy where required
+  if(stringr::str_detect(urls[[1]], "api.gbif.org/v2/species")){
     urls <- glue::glue("{urls}&checklistKey={gbif_checklistKey()}")
   }
 
@@ -123,6 +123,11 @@ capture_taxa_multiple <- function(.query, call = rlang::caller_env()){
                              function(a){glue::glue_collapse(a, sep = "_")}) |>
     unlist()
   
+  # for Kew Gardens / IPNI queries, append a max page size
+  if(.query$atlas == "Kew"){
+    urls <- glue::glue("{urls}&perPage=5")
+  }
+
   # build object and return
   list(type = .query$type,
        atlas = .query$atlas,
@@ -144,8 +149,10 @@ capture_identifiers <- function(.query, call = rlang::caller_env()){
     query <- as.list(search_terms)
     base_url <- url_lookup(.query, error_call = call)
     # create query urls
-    # first for those orgs that use the GBIF taxonomic backbone
-    if(stringr::str_detect(base_url, "api.gbif.org")){
+    # first for those orgs that use either:
+    # 1. the GBIF taxonomic backbone
+    # 2. IPNI (i.e. Kew)
+    if(stringr::str_detect(base_url, "api.gbif.org|ipni.org")){
       urls <- glue::glue(utils::URLdecode(base_url), # necessary to render `{}` correctly
                          id = query) |>
         unlist()

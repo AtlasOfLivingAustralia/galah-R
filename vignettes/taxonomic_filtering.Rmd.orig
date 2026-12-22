@@ -40,14 +40,14 @@ search_taxa("Petroica boodang") |> gt::gt()
 search_taxa("Muscicapa chrysoptera", "Guniibuu") |> gt::gt()
 ```
 <br>
-Where homonyms exist, `search_taxa()` will prompt users to clarify the search term by providing one or more taxonomic ranks in a `tibble`. This example differentiates among the genus Morganella in three kingdoms:
+Where homonyms exist, `search_taxa()` will prompt users to clarify the search term by providing one or more taxonomic ranks, either by using named ranks in your query (below), or by supplying a `tibble`. This example differentiates among the genus Morganella in three kingdoms:
 
 ```{r}
 search_taxa("Morganella") |> gt::gt()
 ```
 
 ```{r}
-search_taxa(tibble(kingdom = "Fungi", genus = "Morganella")) |> gt::gt()
+search_taxa(kingdom = "Fungi", genus = "Morganella") |> gt::gt()
 ```
 <br>
 
@@ -72,7 +72,7 @@ galah_call(type = "species") |>
 
 ```{r}
 galah_call() |>
-  identify(tibble(kingdom = "Fungi", genus = "Morganella")) |>
+  identify(kingdom = "Fungi", genus = "Morganella") |>
   collect() |>
   head() |> 
   gt::gt()

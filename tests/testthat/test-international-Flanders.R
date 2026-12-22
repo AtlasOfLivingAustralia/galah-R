@@ -103,7 +103,7 @@ test_that("`show_all(lists)` works for Flanders", {
 test_that("`unnest()` works for lists in Flanders", {
   skip_galah()
   x <- request_metadata() |>
-    filter(list == "dr565") |>
+    filter(list == "dr492") |> # 29 rows as of 2026-12-21
     unnest() |>
     collect() |>
     skip_unavailable()

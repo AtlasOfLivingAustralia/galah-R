@@ -89,8 +89,8 @@ Flanders,metadata/fields,https://natuurdata.inbo.be/biocache-service/index/field
 Flanders,metadata/fields-unnest,https://natuurdata.inbo.be/biocache-service/occurrence/facets,TRUE
 Flanders,metadata/identifiers,https://api.gbif.org/v1/species/{id},TRUE
 Flanders,metadata/licences,https://natuurdata.inbo.be/image-service/ws/licence,TRUE
-Flanders,metadata/lists,https://natuurdata.inbo.be/species-list/ws/speciesList/,TRUE
-Flanders,metadata/lists-unnest,https://natuurdata.inbo.be/species-list/ws/speciesListItems/{list_id},TRUE
+Flanders,metadata/lists,https://natuurdata.inbo.be/api/lists/v2/speciesList,TRUE
+Flanders,metadata/lists-unnest,https://natuurdata.inbo.be/api/lists/v2/speciesListItems/{list_id},TRUE
 Flanders,metadata/media,https://natuurdata.inbo.be/image-service/ws/image/{id},TRUE
 Flanders,metadata/profiles,https://natuurdata.inbo.be/data-quality-filter-service/api/v1/data-profiles,TRUE
 Flanders,metadata/profiles-unnest,https://natuurdata.inbo.be/data-quality-filter-service/api/v1/data-profiles/{profile},TRUE
@@ -98,7 +98,7 @@ Flanders,metadata/providers,https://natuurdata.inbo.be/collectory/ws/dataProvide
 Flanders,metadata/reasons,https://natuurdata.inbo.be/logger/service/logger/reasons,TRUE
 Flanders,metadata/taxa-single,https://api.gbif.org/v2/species/match?verbose=FALSE&scientificName={name},TRUE
 Flanders,metadata/taxa-multiple,https://api.gbif.org/v2/species/match,TRUE
-Flanders,metadata/taxa-unnest,https://api.gbif.org/v1/species/{id}/children,TRUE
+Flanders,metadata/taxa-unnest,https://api.checklistbank.org/dataset/{dataset}/tree/{id}/children,TRUE
 Global,data/occurrences,https://api.gbif.org/v1/occurrence/download/request,TRUE
 Global,data/occurrences-doi,https://api.gbif.org/v1/occurrence/download/{doi_string},TRUE
 Global,data/occurrences-count,https://api.gbif.org/v1/occurrence/search/predicate,TRUE
@@ -136,11 +136,13 @@ Kew,files/media,https://images.data.kew.org/image/{id}/{size},TRUE
 Kew,metadata/assertions,https://records-ws.data.kew.org/assertions/codes,TRUE
 Kew,metadata/fields,https://records-ws.data.kew.org/index/fields,TRUE
 Kew,metadata/fields-unnest,https://records-ws.data.kew.org/occurrences/facets,TRUE
+Kew,metadata/identifiers,https://www.ipni.org/api/1/n/{id},TRUE
 Kew,metadata/lists,https://lists.data.kew.org/ws/speciesList,TRUE
 Kew,metadata/lists-unnest,https://lists.data/kew.org/ws/speciesListItems/{list_id},TRUE
 Kew,metadata/media,https://images.data.kew.org/ws/image/{id},TRUE
 Kew,metadata/reasons,https://logger.data.kew.org/service/logger/reasons,TRUE
 Kew,metadata/taxa-single,https://species-ws.data.kew.org/search?q={name}&pageSize=5,TRUE
+Kew,metadata/taxa-multiple,https://www.ipni.org/api/1/search,TRUE
 Kew,metadata/taxa-unnest,https://species-ws.data.kew.org/childConcepts/{id},TRUE
 Portugal,data/occurrences,https://registos-ws.gbif.pt/occurrences/offline/download,FALSE
 Portugal,data/occurrences-count,https://registos-ws.gbif.pt/occurrences/search,TRUE

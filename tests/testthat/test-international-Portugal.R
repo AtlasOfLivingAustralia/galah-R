@@ -114,7 +114,7 @@ test_that("`count()` works with `identify()` for Portugal", {
   skip_galah()
   result <- galah_call() |>
     identify("Mammalia") |>
-    count() |>
+    count(family) |>
     collect() |>
 skip_unavailable()
   expect_gt(result$count, 1)

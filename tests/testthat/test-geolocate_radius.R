@@ -90,10 +90,24 @@ test_that("`geolocate_radius()` detects impossible coordinates", {
 })
 
 test_that("`geolocate_radius()` messages when radius is very large", {
+  galah_config(verbose = TRUE)
   radius <- 1600
   geolocate_radius(lon = 151, lat = -32, radius = radius) |>
     expect_message(label = "Supplied radius is larger than the area of Australia")
+  galah_config(verbose = FALSE)
 })
+
+test_that("`geolocate_radius()` doesn't overwrite `filter()`", {
+  x <- galah_call() |>
+    filter(basisOfRecord == "PRESERVED_SPECIMEN") |>
+    geolocate_radius(lat = -23.0333, lon = 132.16667, radius = 2000) |>
+    count() |>
+    capture()
+  x_url <- httr2::url_parse(x$url)
+  expect_equal(x_url$query$q, "(basisOfRecord:\"PRESERVED_SPECIMEN\")")
+  expect_equal(x_url$query$radius, "2000")
+})
+
 
 test_that("`geolocate_radius()` only uses first arguments supplied to lon/lat/radius", {
   multiple_lon <- c(151, 152, 153)
