@@ -169,12 +169,22 @@ collect_occurrences_search_gbif <- function(.query,
 collect_occurrences_search_la <- function(.query, 
                                           call = rlang::caller_env()){
   result <- query_API(.query, error_call = call)
-
+  
   # pull required info from API into a tibble
   df <- result |>
     purrr::pluck("occurrences") |>
     purrr::map(build_tibble_from_nested_list) |>
     dplyr::bind_rows()
+  
+  # extract `otherProperties`
+  if(any(colnames(df) == "otherProperties")){
+    df2 <- df |>
+      dplyr::pull("otherProperties") |>
+      dplyr::bind_rows()
+    df <- df |>
+      dplyr::select(-"otherProperties") |>
+      dplyr::bind_cols(df2)
+  }
   
   attr(df, "total_n") <- result$totalRecords
 

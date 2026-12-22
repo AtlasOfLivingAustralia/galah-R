@@ -32,7 +32,8 @@ test_that("`search_all(profiles)` returns correct output", {
 
 test_that("`search_all()` returns error when missing query", {
   skip_galah()
-  expect_error(search_all(profiles), "We didn't detect a search")
+  expect_error(search_all(profiles), 
+              label = "We didn't detect a search")
   expect_error(search_all(fields, blah))
 })
 

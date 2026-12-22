@@ -95,6 +95,7 @@ test_that("`identify()` truncates unmatched list of taxa at 3 ", {
     "\"blarghy\", \"blorp\", \"florp\" + 1 more\"\n",
     "\n")
   actual_messages <- purrr::pluck(x, "messages")
+  actual_messages <- actual_messages[!stringr::str_detect(actual_messages, "^waiting")]
   # NOTE: due to differences in how dot points are represented, this test
   # fails unless we handle the strings carefully
   expect_equal(

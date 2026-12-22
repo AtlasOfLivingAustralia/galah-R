@@ -34,8 +34,8 @@ capture_taxa_single <- function(.query, call = rlang::caller_env()){
                     name = terms_formatted,
                     error_call = call)
   
-  # For GBIF (only), switch to CoL taxonomy
-  if(.query$atlas == "Global"){
+  # For those using CoL taxonomy (GBIF and VBP) swap to new taxonomy
+  if(stringr::str_detect(url[[1]], "api.gbif.org/v2/species")){
     url <- glue::glue("{url}&checklistKey={gbif_checklistKey()}")
   }
   
@@ -113,8 +113,8 @@ capture_taxa_multiple <- function(.query, call = rlang::caller_env()){
                      }) |>
     unlist()
 
-  # For GBIF (only), switch to CoL taxonomy
-  if(.query$atlas == "Global"){
+  # switch to CoL taxonomy where required
+  if(stringr::str_detect(urls[[1]], "api.gbif.org/v2/species")){
     urls <- glue::glue("{urls}&checklistKey={gbif_checklistKey()}")
   }
 

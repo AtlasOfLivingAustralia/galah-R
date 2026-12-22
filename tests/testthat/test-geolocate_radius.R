@@ -127,5 +127,14 @@ test_that("`geolocate_radius()` only uses first arguments supplied to lon/lat/ra
     expect_equal(expected_object$radius)
 })
 
+test_that("`geolocate_radius()` works with `filter()`", {
+  skip_galah()
+  x <- galah_call() |>
+    filter(basisOfRecord == "PRESERVED_SPECIMEN") |>
+    geolocate_radius(lat = -23.0333, lon = 132.16667, radius = 2000) |>
+    count() |>
+    collapse()
+})
+
 # TODO: (after implementing) geolocate_radius uses only first coordinates of tibble with many coordinates
 rm(purrr_radius, quiet_radius)

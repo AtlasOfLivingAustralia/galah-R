@@ -249,11 +249,18 @@ clean_la_taxa <- function(result,
     # ensure that scientificName is present
     col_names <- colnames(result_df)
     if(!any(col_names == "scientificName") & any(col_names == "name")){
-      result_df <- dplyr::rename(result_df, scientificName = name)
+      result_df <- dplyr::rename(result_df, "scientificName" = "name")
+    }
+
+    # filter to only those records with a filled `scientificName`
+    if(any(colnames(result_df) == "scientificName")){
+      result_df <- result_df |>
+        dplyr::filter(!is.na(.data$scientificName))
     }
 
     # calculate closest match, and return nothing if no match given
-    if(nrow(result_df) > 1){
+    if(nrow(result_df) > 1 & 
+       any(colnames(result_df) == "scientificName")){
       string_distances <- utils::adist(
         tolower(search_terms), 
         tolower(result_df$scientificName))[1, ]
@@ -265,7 +272,13 @@ clean_la_taxa <- function(result,
         tibble::tibble(search_term = search_terms)
       }
     }else{
-      tibble::tibble(search_term = search_terms)
+      if(nrow(result_df) < 1){
+        tibble::tibble(search_term = search_terms)
+      }else{
+        result_df[1, ] # this could plausibly return an arbitrary
+        # row of a tibble that lacks `scientificName`,
+        # but that outcome is considered low-risk.
+      }
     }
   })
 }
@@ -296,8 +309,8 @@ collect_identifiers <- function(.query,
   if(!any(colnames(result) == "success")){ # GBIF doesn't indicate success
     # we avoid `.query$atlas == "Global"` here because other atlases use GBIF APIs
     result <- result |>
-      dplyr::mutate(success = TRUE) |>
-      dplyr::relocate(success, .before = 1)
+      dplyr::mutate("success" = TRUE) |>
+      dplyr::relocate("success", .before = 1)
   }
   
   result <- result |>

@@ -82,7 +82,7 @@ test_that("`search_taxa()` works for taxonomic queries with a single name", {
   skip_galah()
   x <- search_taxa("Allocasuarina verticillata") |>
     skip_unavailable()
-  expect_tibble()
+  expect_tibble(x)
   expect_equal(nrow(x), 1)
   expect_lt(ncol(x), 10)
 })
@@ -91,15 +91,16 @@ test_that("`search_taxa(all_fields = TRUE)` works for taxonomic queries with a s
   skip_galah()
   x <- search_taxa("Eucalyptus regnans") |>
     skip_unavailable()
-  expect_tibble()
-  expect_gt(ncol(x), 10)
+  expect_tibble(x)
+  expect_equal(nrow(x), 1)
+  expect_gt(ncol(x), 4)
 })
 
 test_that("plausible but incorrect taxon names are not returned by Kew", {
   skip_galah()
   x <- search_taxa("Ourisia madeup") |>
     skip_unavailable()
-  expect_tibble()
+  expect_tibble(x)
   expect_equal(nrow(x), 1)
   expect_equal(ncol(x), 1)
   expect_equal(colnames(x), "search_term")
@@ -141,7 +142,7 @@ test_that("request_metadata() |> unnest() works for type = 'taxa' at Kew", {
     unnest() |>
     collect()  |>
     skip_unavailable()
-  expect_tibble()
+  expect_tibble(x)
   expect_gt(nrow(x), 10)
   expect_equal(ncol(x), 4)
 

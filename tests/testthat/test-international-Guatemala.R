@@ -68,7 +68,7 @@ test_that("`search_all(taxa)` runs without error for Guatemala", {
   x <- search_all(taxa, "Plantae") |>
     expect_no_error()
   expect_tibble(x)
-  expect_equal(nrow(x), 0)
+  expect_equal(nrow(x), 1)
 })
 
 test_that("`show_values()` works for fields for Guatemala", {
