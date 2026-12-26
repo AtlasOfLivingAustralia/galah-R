@@ -204,6 +204,36 @@ test_that("`count()` filters correctly with galah_geolocate/galah_bbox/galah_rad
   expect_lt(count_1, count_2, count_3)
 })
 
+test_that("species counts request exact facet totals, including within groups", {
+  request <- galah_call(type = "species", from = "Australia")
+  ungrouped <- request |> count() |> collapse()
+  params <- httr2::url_parse(ungrouped$url$url)$query
+  expect_equal(params$facets, "speciesID")
+  expect_equal(params$flimit, "-1")
+
+  # Supply the grouping values without calling the atlas.
+  local_mocked_bindings(query_API = function(.query, ...){
+    list(list(count = 2L, fieldResult = list(
+      list(label = "2020", i18nCode = "year.2020", count = 5L, fq = "year:2020"),
+      list(label = "2021", i18nCode = "year.2021", count = 3L, fq = "year:2021")
+    )))
+  })
+  grouped <- request |> group_by(year) |> count() |> collapse()
+  expect_equal(grouped$url$year, c("2020", "2021"))
+  for(url in grouped$url$url){
+    params <- httr2::url_parse(url)$query
+    expect_equal(params$facets, "speciesID")
+    expect_equal(params$flimit, "-1")
+  }
+})
+
+test_that("a single group with no matching species keeps its label and counts zero", {
+  local_mocked_bindings(query_API = function(...) list(list()))
+  query <- list(url = tibble::tibble(year = "2020", url = "example"))
+  expect_identical(collect_species_count(query),
+                   tibble::tibble(year = "2020", count = 0L))
+})
+
 test_that("`count()` returns species counts", {
   skip_galah()
   count_species <- galah_call(type = "species") |>
