@@ -6,7 +6,7 @@ collect_species_count <- function(.query,
   result <- query_API(.query, error_call = call)
   counts <- purrr::map(result, extract_species_count) |> 
     unlist()
-  if(nrow(.query$url) > 1){
+  if(ncol(.query$url) > 1){
     .query |>
       purrr::pluck("url") |>
       dplyr::select(-url) |>
@@ -20,5 +20,9 @@ collect_species_count <- function(.query,
 #' @noRd
 #' @keywords Internal
 extract_species_count <- function(x){
+  # An unrestricted facet query returns an empty list for no matches.
+  if(length(x) == 0){
+    return(0L)
+  }
   purrr::pluck(x, !!!list(1, "count"))
 }

@@ -34,10 +34,11 @@ capture_species_count_atlas <- function(.query,
                        apply_profile = .query$apply_profile,
                        atlas = .query$atlas)
   
-  # set behaviour depending on `group_by()`
+  # A limited facet query can return an estimate of the number of species.
+  # Request all values so the atlas counts the distinct IDs.
   if(is.null(.query$group_by)){
     url$query <- c(query,
-                   list(flimit = 1, 
+                   list(flimit = -1,
                         facets = facet_variable))
     result <- list(type = .query$type,
                    atlas = .query$atlas,
@@ -49,7 +50,7 @@ capture_species_count_atlas <- function(.query,
     names(facets) <- rep("facets", length(facets))
     url$query <- c(query,
                    facets,
-                   parse_slice_arrange(.query$slice_arrange),
+                   parse_slice_arrange(.query$slice_arrange)["fsort"],
                    list(flimit = -1))
     result <- list(type =.query$type,
                    atlas = .query$atlas,
