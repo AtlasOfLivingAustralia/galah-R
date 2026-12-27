@@ -125,20 +125,6 @@ collapse_occurrences_count_atlas_groupby_crossed <- function(.query,
     result_df <- result_list[[1]]
   }
  
-  # # extract existing fq statements
-  query <- httr2::url_parse(.query$url)$query
-  if(is.null(query$fq)){
-    fqs <- NULL
-  }else{
-    fqs <- strsplit(query$fq, "AND")[[1]]
-    fqs <- fqs[!grepl(glue::glue_collapse(kept_facets, sep = "|"), fqs)] # remove fqs that relate to parsed facets
-    if(length(fqs) < 1){
-      fqs <- NULL
-    }else{
-      fqs <- glue::glue_collapse(fqs, sep = " AND ")
-    }
-  }
-  
   # glue `fq` statements together 
   result_df <- result_df |>
     dplyr::rowwise() |>
@@ -147,8 +133,9 @@ collapse_occurrences_count_atlas_groupby_crossed <- function(.query,
                     glue::glue_collapse( sep = " AND ")) |>
     dplyr::select(-dplyr::starts_with("fq")) |>
     dplyr::ungroup()
-  if(!is.null(fqs)){
-    result_df$query <- glue::glue("{fqs} AND {result_df$query}")
+  # Keep the original expression intact. Values can contain AND or a facet name.
+  if(!is.null(url$query$fq)){
+    result_df$query <- glue::glue("{url$query$fq} AND {result_df$query}")
   }
   
   # recombine into urls
@@ -165,7 +152,7 @@ collapse_occurrences_count_atlas_groupby_crossed <- function(.query,
   }, url = url_final)
   
   result_df$url <- unlist(url_list)
-  result_df <- dplyr::select(result_df, -query)
+  result_df$query <- NULL
 
   # join and export
   c(list(type = data_cached$type,

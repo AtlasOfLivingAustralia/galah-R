@@ -243,6 +243,25 @@ test_that("species counts work with group_by()", {
   expect_true(all(count_records$count >= count_species$count))
 })
 
+test_that("crossed counts keep filter values that contain a facet name or AND", {
+  facet <- list(label = "Eolophus roseicapilla", count = 10L,
+                i18nCode = "species.Eolophus roseicapilla",
+                fq = 'species:"Eolophus roseicapilla"')
+  local_mocked_bindings(
+    query_API = function(...) list(list(count = 1L, fieldResult = list(facet)))
+  )
+  query <- galah_call(from = "Australia") |>
+    filter(year == 2024, taxonRank == "species", locality == "SANDY BAY") |>
+    group_by(species, month) |>
+    count() |>
+    capture() |>
+    collapse_occurrences_count_atlas_groupby_crossed()
+  fq <- httr2::url_parse(query$url$url)$query$fq
+  expect_match(fq, 'taxonRank:"species"', fixed = TRUE)
+  expect_match(fq, 'locality:"SANDY BAY"', fixed = TRUE)
+  expect_match(fq, facet$fq, fixed = TRUE)
+})
+
 test_that("order of `group_by()` doesn't affect result in `count()", {
   # This is a test for Issue #198 raised by @shandiya
   # https://github.com/AtlasOfLivingAustralia/galah-R/issues/198
